@@ -1,10 +1,10 @@
 {
   "status": "ready",
   "source": "국민참여입법센터 공식 API",
-  "generatedAt": "2026-11-28T20:05:51.775609+00:00",
+  "generatedAt": "2026-11-29T07:30:51.111180+00:00",
   "range": {
-    "from": "2026-05-28",
-    "to": "2027-05-28"
+    "from": "2026-05-29",
+    "to": "2027-05-29"
   },
   "requestCount": 34,
   "records": [
@@ -5940,23 +5940,6 @@
       "fileName": "(법령안) 학교급식법 시행령 일부개정령(안)#3.hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/10941992/C6664VI7GGJZ5P91RXG2",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87790"
-    },
-    {
-      "noticeKey": "notice:86898:날짜미상",
-      "sequence": "86898",
-      "title": "학교급식법 시행령 일부개정령안 입법예고",
-      "lawClass": "대통령령",
-      "ministry": "교육부",
-      "noticeNo": "2026-222",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "2000000327372",
-      "announceType": "TYPE5",
-      "fileName": "학교급식법 시행령 일부개정령안.hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10800416/7NDNSWBH4GNF0VPU0HJ1",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/86898"
     },
     {
       "noticeKey": "notice:87344:날짜미상",
@@ -12861,23 +12844,6 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88016"
     },
     {
-      "noticeKey": "notice:86866:날짜미상",
-      "sequence": "86866",
-      "title": "상법 시행령 일부개정령안 입법예고",
-      "lawClass": "대통령령",
-      "ministry": "법무부",
-      "noticeNo": "2026-212",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "2000000327486",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 상법 시행령 일부개정령(안).pdf",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10810046/B0RFEINDN49BGFLBFL9J",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/86866"
-    },
-    {
       "noticeKey": "notice:88094:날짜미상",
       "sequence": "88094",
       "title": "산지관리법 시행령 일부개정령안 입법예고",
@@ -14323,6 +14289,23 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87110"
     },
     {
+      "noticeKey": "notice:87880:날짜미상",
+      "sequence": "87880",
+      "title": "법무부와 그 소속기관 직제 시행규칙 일부개정령안 입법예고",
+      "lawClass": "부령",
+      "ministry": "법무부",
+      "noticeNo": "2026-292",
+      "announcedDate": "",
+      "startDate": "",
+      "endDate": "",
+      "status": "진행 중",
+      "mappingLbicId": "2000000329340",
+      "announceType": "TYPE5",
+      "fileName": "(법령안) 법무부와 그 소속기관 직제 시행규칙 일부개정령(안).hwpx",
+      "fileUrl": "http://www.lawmaking.go.kr/file/download/10951740/QDWJXAH4HZSIOV0OYR1O",
+      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87880"
+    },
+    {
       "noticeKey": "notice:87432:날짜미상",
       "sequence": "87432",
       "title": "법무부와 그 소속기관 직제 시행규칙 일부개정령안 입법예고",
@@ -14355,23 +14338,6 @@
       "fileName": "(법령안) 법무부와 그 소속기관 직제 시행규칙 일부개정령(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/10984568/NZ0KE1B2FI4SY6S52NDK",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88082"
-    },
-    {
-      "noticeKey": "notice:87880:날짜미상",
-      "sequence": "87880",
-      "title": "법무부와 그 소속기관 직제 시행규칙 일부개정령안 입법예고",
-      "lawClass": "부령",
-      "ministry": "법무부",
-      "noticeNo": "2026-292",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "2000000329340",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 법무부와 그 소속기관 직제 시행규칙 일부개정령(안).hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10951740/QDWJXAH4HZSIOV0OYR1O",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87880"
     },
     {
       "noticeKey": "notice:88564:날짜미상",
@@ -16040,6 +16006,23 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88070"
     },
     {
+      "noticeKey": "notice:87874:날짜미상",
+      "sequence": "87874",
+      "title": "대기환경보전법 시행령 일부개정령안 입법예고",
+      "lawClass": "대통령령",
+      "ministry": "기후에너지환경부",
+      "noticeNo": "2026-743",
+      "announcedDate": "",
+      "startDate": "",
+      "endDate": "",
+      "status": "진행 중",
+      "mappingLbicId": "2000000327094",
+      "announceType": "TYPE5",
+      "fileName": "(법령안) 대기환경보전법 시행령 일부개정령(안).hwpx",
+      "fileUrl": "http://www.lawmaking.go.kr/file/download/10952070/EWS1VMZWPTHN0GY5D1XT",
+      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87874"
+    },
+    {
       "noticeKey": "notice:87700:날짜미상",
       "sequence": "87700",
       "title": "대기환경보전법 시행령 일부개정령안 입법예고",
@@ -16074,21 +16057,21 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87888"
     },
     {
-      "noticeKey": "notice:87874:날짜미상",
-      "sequence": "87874",
-      "title": "대기환경보전법 시행령 일부개정령안 입법예고",
-      "lawClass": "대통령령",
+      "noticeKey": "notice:87832:날짜미상",
+      "sequence": "87832",
+      "title": "대기환경보전법 시행규칙 일부개정령안 입법예고",
+      "lawClass": "부령",
       "ministry": "기후에너지환경부",
-      "noticeNo": "2026-743",
+      "noticeNo": "2026-744",
       "announcedDate": "",
       "startDate": "",
       "endDate": "",
       "status": "진행 중",
-      "mappingLbicId": "2000000327094",
+      "mappingLbicId": "0",
       "announceType": "TYPE5",
-      "fileName": "(법령안) 대기환경보전법 시행령 일부개정령(안).hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10952070/EWS1VMZWPTHN0GY5D1XT",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87874"
+      "fileName": "(법령안) 대기환경보전법 시행규칙 일부개정령(안).hwpx",
+      "fileUrl": "http://www.lawmaking.go.kr/file/download/10952106/UDIKCB62I9K4WHV3WTE8",
+      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87832"
     },
     {
       "noticeKey": "notice:87702:날짜미상",
@@ -16106,23 +16089,6 @@
       "fileName": "(법령안) 대기환경보전법 시행규칙 일부개정령(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/10914654/BPIH17K9QDHL1TCW31NJ",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87702"
-    },
-    {
-      "noticeKey": "notice:87832:날짜미상",
-      "sequence": "87832",
-      "title": "대기환경보전법 시행규칙 일부개정령안 입법예고",
-      "lawClass": "부령",
-      "ministry": "기후에너지환경부",
-      "noticeNo": "2026-744",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "0",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 대기환경보전법 시행규칙 일부개정령(안).hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10952106/UDIKCB62I9K4WHV3WTE8",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87832"
     },
     {
       "noticeKey": "notice:88308:날짜미상",
@@ -16718,23 +16684,6 @@
       "fileName": "(법령안) 기후위기 대응을 위한 탄소중립·녹색성장 기본법시행령 일부개정령(안).pdf",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/10860454/UIZ6YK0NZSK1WE5IP0YN",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87188"
-    },
-    {
-      "noticeKey": "notice:86896:날짜미상",
-      "sequence": "86896",
-      "title": "기후에너지환경부와 그 소속기관 직제 시행규칙 일부개정령안 입법예고",
-      "lawClass": "부령",
-      "ministry": "기후에너지환경부",
-      "noticeNo": "2026-512",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "2000000318546",
-      "announceType": "TYPE5",
-      "fileName": "기후에너지환경부와 그 소속기관 직제 시행규칙 일부개정령안.hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10839526/AW28UVKEREDNQP44USFW",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/86896"
     },
     {
       "noticeKey": "notice:87562:날짜미상",
@@ -17944,23 +17893,6 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87270"
     },
     {
-      "noticeKey": "notice:87998:날짜미상",
-      "sequence": "87998",
-      "title": "국방부와 그 소속기관 직제 일부개정령안 입법예고",
-      "lawClass": "대통령령",
-      "ministry": "행정안전부",
-      "noticeNo": "2026-970",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "2000000329664",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 국방부와 그 소속기관 직제 일부개정령(안).hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10974578/59NGCXK4OLUWONJ3DRLX",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87998"
-    },
-    {
       "noticeKey": "notice:87840:날짜미상",
       "sequence": "87840",
       "title": "국방부와 그 소속기관 직제 일부개정령안 입법예고",
@@ -17976,6 +17908,23 @@
       "fileName": "(법령안) 국방부와 그 소속기관 직제 일부개정령(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/10952820/YDK73CX9AEUTSY0UFMJG",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87840"
+    },
+    {
+      "noticeKey": "notice:87998:날짜미상",
+      "sequence": "87998",
+      "title": "국방부와 그 소속기관 직제 일부개정령안 입법예고",
+      "lawClass": "대통령령",
+      "ministry": "행정안전부",
+      "noticeNo": "2026-970",
+      "announcedDate": "",
+      "startDate": "",
+      "endDate": "",
+      "status": "진행 중",
+      "mappingLbicId": "2000000329664",
+      "announceType": "TYPE5",
+      "fileName": "(법령안) 국방부와 그 소속기관 직제 일부개정령(안).hwpx",
+      "fileUrl": "http://www.lawmaking.go.kr/file/download/10974578/59NGCXK4OLUWONJ3DRLX",
+      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87998"
     },
     {
       "noticeKey": "notice:88112:날짜미상",
