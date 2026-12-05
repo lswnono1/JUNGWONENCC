@@ -1,7 +1,7 @@
 {
   "status": "ready",
   "source": "국민참여입법센터 공식 API",
-  "generatedAt": "2026-12-05T07:49:54.941674+00:00",
+  "generatedAt": "2026-12-05T20:32:51.540688+00:00",
   "range": {
     "from": "2026-06-05",
     "to": "2027-06-05"
@@ -2882,6 +2882,23 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89180"
     },
     {
+      "noticeKey": "notice:89200:2026-10-26",
+      "sequence": "89200",
+      "title": "한국주택금융공사법 시행령 일부개정령안 입법예고",
+      "lawClass": "대통령령",
+      "ministry": "금융위원회",
+      "noticeNo": "2026-725",
+      "announcedDate": "2026-10-26",
+      "startDate": "2026-10-26",
+      "endDate": "",
+      "status": "진행 중",
+      "mappingLbicId": "0",
+      "announceType": "TYPE5",
+      "fileName": "(법령안) 한국주택금융공사법 시행령 일부개정령(안).hwpx",
+      "fileUrl": "http://www.lawmaking.go.kr/file/download/11179480/225BCA5JQ9W011ZLRTMB",
+      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89200"
+    },
+    {
       "noticeKey": "notice:89166:2026-10-26",
       "sequence": "89166",
       "title": "산업통상부와 그 소속기관 직제 시행규칙 일부개정령안 입법예고",
@@ -2999,23 +3016,6 @@
       "fileName": "(법령안) 공유재산 및 물품 관리법 시행령 일부개정령(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/11176770/WFDJOOXJ5AFYK5CC75LL",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89202"
-    },
-    {
-      "noticeKey": "notice:89200:2026-10-26",
-      "sequence": "89200",
-      "title": "[진행]한국주택금융공사법 시행령 일부개정령안 입법예고",
-      "lawClass": "대통령령",
-      "ministry": "금융위원회",
-      "noticeNo": "2026-725",
-      "announcedDate": "2026-10-26",
-      "startDate": "2026-10-26",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "0",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 한국주택금융공사법 시행령 일부개정령(안).hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/11179480/225BCA5JQ9W011ZLRTMB",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89200"
     },
     {
       "noticeKey": "notice:89170:2026-10-26",
