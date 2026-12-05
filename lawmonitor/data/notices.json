@@ -1,10 +1,10 @@
 {
   "status": "ready",
   "source": "국민참여입법센터 공식 API",
-  "generatedAt": "2026-12-04T20:53:24.876376+00:00",
+  "generatedAt": "2026-12-05T07:49:54.941674+00:00",
   "range": {
-    "from": "2026-06-04",
-    "to": "2027-06-04"
+    "from": "2026-06-05",
+    "to": "2027-06-05"
   },
   "requestCount": 34,
   "records": [
@@ -6554,23 +6554,6 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87574"
     },
     {
-      "noticeKey": "notice:87000:날짜미상",
-      "sequence": "87000",
-      "title": "출입국관리법 시행령 일부개정령안 입법예고",
-      "lawClass": "대통령령",
-      "ministry": "법무부",
-      "noticeNo": "2026-225",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "2000000327898",
-      "announceType": "TYPE5",
-      "fileName": "출입국관리법 시행령 일부개정령안.hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10830124/TW2D98G6F75TLGZ0YFFP",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87000"
-    },
-    {
       "noticeKey": "notice:87224:날짜미상",
       "sequence": "87224",
       "title": "출입국관리법 시행규칙 일부개정령안 입법예고",
@@ -6586,23 +6569,6 @@
       "fileName": "(법령안) 출입국관리법 시행규칙 일부개정령(안).pdf",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/10860386/A8ML1ULKV470E9L1DDD3",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87224"
-    },
-    {
-      "noticeKey": "notice:86998:날짜미상",
-      "sequence": "86998",
-      "title": "출입국관리법 시행규칙 일부개정령안 입법예고",
-      "lawClass": "부령",
-      "ministry": "법무부",
-      "noticeNo": "2026-226",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "2000000327926",
-      "announceType": "TYPE5",
-      "fileName": "출입국관리법 시행규칙 일부개정령안.hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10832290/1AWZG9DJET8FYK9M3Q2I",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/86998"
     },
     {
       "noticeKey": "notice:88182:날짜미상",
@@ -6790,23 +6756,6 @@
       "fileName": "(법령안) 청소년복지 지원법 시행령 일부개정령(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/10971992/OU6Q746GA4WZ0U3GOQLN",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87974"
-    },
-    {
-      "noticeKey": "notice:86950:날짜미상",
-      "sequence": "86950",
-      "title": "청렴 및 국민권익보호 교육 지원법 제정안 입법예고",
-      "lawClass": "법률",
-      "ministry": "국민권익위원회",
-      "noticeNo": "2026-56",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "0",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 청렴 및 국민권익보호 교육 지원법 제정(안).pdf",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10824138/3EC8W9WDWHLZO2BZMEO5",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/86950"
     },
     {
       "noticeKey": "notice:88122:날짜미상",
@@ -7574,23 +7523,6 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88294"
     },
     {
-      "noticeKey": "notice:86994:날짜미상",
-      "sequence": "86994",
-      "title": "지방교육행정기관에 두는 국가공무원의 정원 중 고위공무원단 직위의 직무등급의 표시 등에 관한 규칙 일부개정령안 입법예고",
-      "lawClass": "부령",
-      "ministry": "교육부",
-      "noticeNo": "2026-230",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "2000000326758",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 지방교육행정기관에 두는 국가공무원의 정원 중 고위공무원단 직위의 직무등급의 표시 등에 관한 규칙 일부개정령(안).hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10853768/N9BTBRQGY7HW9NCE90MX",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/86994"
-    },
-    {
       "noticeKey": "notice:88240:날짜미상",
       "sequence": "88240",
       "title": "지방교육재정교부금법 일부개정법률안 입법예고",
@@ -7897,23 +7829,6 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87968"
     },
     {
-      "noticeKey": "notice:87558:날짜미상",
-      "sequence": "87558",
-      "title": "중대범죄수사청 조직 및 운영에 관한 법률 시행령 제정안 재입법예고",
-      "lawClass": "대통령령",
-      "ministry": "행정안전부",
-      "noticeNo": "2026-880",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "2000000328220",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 중대범죄수사청 조직 및 운영에 관한 법률 시행령 제정(안).hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10903924/NSJ4045WTD4WDP5FDVVF",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87558"
-    },
-    {
       "noticeKey": "notice:87964:날짜미상",
       "sequence": "87964",
       "title": "중대범죄수사청 조직 및 운영에 관한 법률 시행령 제정안 재입법예고",
@@ -7929,6 +7844,23 @@
       "fileName": "(법령안) 중대범죄수사청 조직 및 운영에 관한 법률 시행령 제정(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/10970126/CJOYYULH5BYW9SFLARSO",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87964"
+    },
+    {
+      "noticeKey": "notice:87558:날짜미상",
+      "sequence": "87558",
+      "title": "중대범죄수사청 조직 및 운영에 관한 법률 시행령 제정안 재입법예고",
+      "lawClass": "대통령령",
+      "ministry": "행정안전부",
+      "noticeNo": "2026-880",
+      "announcedDate": "",
+      "startDate": "",
+      "endDate": "",
+      "status": "진행 중",
+      "mappingLbicId": "2000000328220",
+      "announceType": "TYPE5",
+      "fileName": "(법령안) 중대범죄수사청 조직 및 운영에 관한 법률 시행령 제정(안).hwpx",
+      "fileUrl": "http://www.lawmaking.go.kr/file/download/10903924/NSJ4045WTD4WDP5FDVVF",
+      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87558"
     },
     {
       "noticeKey": "notice:87244:날짜미상",
@@ -11569,40 +11501,6 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87596"
     },
     {
-      "noticeKey": "notice:86948:날짜미상",
-      "sequence": "86948",
-      "title": "시설물의 안전 및 유지관리에 관한 특별법 시행령 일부개정령안 입법예고",
-      "lawClass": "대통령령",
-      "ministry": "국토교통부",
-      "noticeNo": "2026-754",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "2000000327524",
-      "announceType": "TYPE5",
-      "fileName": "시설물의 안전 및 유지관리에 관한 특별법 시행령 일부개정령안.hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10810894/W1AYM2YLAC5DGFH5054S",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/86948"
-    },
-    {
-      "noticeKey": "notice:86946:날짜미상",
-      "sequence": "86946",
-      "title": "시설물의 안전 및 유지관리에 관한 특별법 시행규칙 일부개정령안 입법예고",
-      "lawClass": "부령",
-      "ministry": "국토교통부",
-      "noticeNo": "2026-755",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "2000000327532",
-      "announceType": "TYPE5",
-      "fileName": "시설물의 안전 및 유지관리에 관한 특별법 시행규칙 일부개정령안.hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10812902/IOKAS96LAUBCHVEH4SBC",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/86946"
-    },
-    {
       "noticeKey": "notice:87058:날짜미상",
       "sequence": "87058",
       "title": "스토킹방지 및 피해자보호 등에 관한 법률 시행령 일부개정령안 입법예고",
@@ -11975,23 +11873,6 @@
       "fileName": "(법령안) 소방청과 그 소속기관 직제 시행규칙 일부개정령(안).pdf",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/10883650/APE1E5HWGT9G4QX0R0PD",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87412"
-    },
-    {
-      "noticeKey": "notice:86944:날짜미상",
-      "sequence": "86944",
-      "title": "소방청과 그 소속기관 직제 시행규칙 일부개정령안 입법예고",
-      "lawClass": "부령",
-      "ministry": "소방청",
-      "noticeNo": "2026-97",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "2000000327572",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 소방청과 그 소속기관 직제 시행규칙 일부개정령(안).pdf",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10824282/Z2BOLP2PWBZIJ1V259JC",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/86944"
     },
     {
       "noticeKey": "notice:88064:날짜미상",
@@ -17145,23 +17026,6 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87944"
     },
     {
-      "noticeKey": "notice:87002:날짜미상",
-      "sequence": "87002",
-      "title": "국제상사조정을 통한 화해계약의 승인 및 집행에 관한 법률 제정법률안 입법예고",
-      "lawClass": "법률",
-      "ministry": "법무부",
-      "noticeNo": "2026-178",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "0",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 국제상사조정을 통한 화해계약의 승인 및 집행에 관한 법률 제정법률(안).pdf",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10823964/U02NFHL9DHE4WE15IRDN",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87002"
-    },
-    {
       "noticeKey": "notice:87976:날짜미상",
       "sequence": "87976",
       "title": "국제물류진흥지역 지정 및 육성에 관한 특별법 시행령 제정안 입법예고",
@@ -18571,23 +18435,6 @@
       "fileName": "(법령안) 교육부와 그 소속기관 직제 시행규칙 일부개정령(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/10886002/8N4OYP2V3H274AIW6DYI",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87430"
-    },
-    {
-      "noticeKey": "notice:86996:날짜미상",
-      "sequence": "86996",
-      "title": "교육부와 그 소속기관 직제 시행규칙 일부개정령안 입법예고",
-      "lawClass": "부령",
-      "ministry": "교육부",
-      "noticeNo": "2026-229",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "2000000327650",
-      "announceType": "TYPE5",
-      "fileName": "교육부와 그 소속기관 직제 시행규칙 일부개정령안.hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10815690/SATFJ3P5LOYL0CZ9ZFP7",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/86996"
     },
     {
       "noticeKey": "notice:87922:날짜미상",
@@ -20934,23 +20781,6 @@
       "fileName": "(법령안) 감염병의 예방 및 관리에 관한 법률 시행규칙 일부개정령(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/11122230/06NHKGFXO72O6KGK4JJR",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88934"
-    },
-    {
-      "noticeKey": "notice:86952:날짜미상",
-      "sequence": "86952",
-      "title": "감염병의 예방 및 관리에 관한 법률 시행규칙 일부개정령안 입법예고",
-      "lawClass": "부령",
-      "ministry": "질병관리청",
-      "noticeNo": "2026-247",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "2000000331552",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 감염병의 예방 및 관리에 관한 법률 시행규칙 일부개정령(안).pdf",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10824284/DV83FL9GQ626I33R5AB4",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/86952"
     },
     {
       "noticeKey": "notice:88674:날짜미상",
