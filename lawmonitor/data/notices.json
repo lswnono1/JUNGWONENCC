@@ -1,12 +1,12 @@
 {
   "status": "ready",
   "source": "국민참여입법센터 공식 API",
-  "generatedAt": "2026-12-05T20:32:51.540688+00:00",
+  "generatedAt": "2026-12-06T07:37:14.384451+00:00",
   "range": {
-    "from": "2026-06-05",
-    "to": "2027-06-05"
+    "from": "2026-06-06",
+    "to": "2027-06-06"
   },
-  "requestCount": 34,
+  "requestCount": 33,
   "records": [
     {
       "noticeKey": "notice:89672:2026-11-30",
@@ -6894,23 +6894,6 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88228"
     },
     {
-      "noticeKey": "notice:86992:날짜미상",
-      "sequence": "86992",
-      "title": "철도안전법 시행령 일부개정령(안) 입법예고",
-      "lawClass": "대통령령",
-      "ministry": "국토교통부",
-      "noticeNo": "2026-43",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "2000000323204",
-      "announceType": "TYPE5",
-      "fileName": "철도안전법 시행령 일부개정령안.hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10854398/IM3HB7HTB8DA09HQIIR2",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/86992"
-    },
-    {
       "noticeKey": "notice:88226:날짜미상",
       "sequence": "88226",
       "title": "철도안전법 시행규칙 일부개정령안 입법예고",
@@ -6926,23 +6909,6 @@
       "fileName": "(법령안) 철도안전법 시행규칙 일부개정령(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/11005594/PM0KA5V8LFUFE7EG8MTG",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88226"
-    },
-    {
-      "noticeKey": "notice:86990:날짜미상",
-      "sequence": "86990",
-      "title": "철도안전법 시행규칙 일부개정령(안) 입법예고",
-      "lawClass": "부령",
-      "ministry": "국토교통부",
-      "noticeNo": "2026-44",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "2000000323312",
-      "announceType": "TYPE5",
-      "fileName": "철도안전법 시행규칙 일부개정령안.hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10817090/A3CTPOUC6T3COUR91OMP",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/86990"
     },
     {
       "noticeKey": "notice:88808:날짜미상",
@@ -11008,40 +10974,6 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87278"
     },
     {
-      "noticeKey": "notice:87010:날짜미상",
-      "sequence": "87010",
-      "title": "양식산업발전법 시행령 일부개정령안 입법예고",
-      "lawClass": "대통령령",
-      "ministry": "해양수산부",
-      "noticeNo": "2026-1040",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "2000000327746",
-      "announceType": "TYPE5",
-      "fileName": "양식산업발전법 시행령 일부개정령안.hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10830306/T0SUGV7F6VXA83R9TLXK",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87010"
-    },
-    {
-      "noticeKey": "notice:87036:날짜미상",
-      "sequence": "87036",
-      "title": "양식산업발전법 시행규칙 일부개정령안 입법예고",
-      "lawClass": "부령",
-      "ministry": "해양수산부",
-      "noticeNo": "2026-1041",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "2000000327776",
-      "announceType": "TYPE5",
-      "fileName": "양식산업발전법 시행규칙 일부개정령안.hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10830502/8YC7I5796R7Q3H3Q1C58",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87036"
-    },
-    {
       "noticeKey": "notice:87108:날짜미상",
       "sequence": "87108",
       "title": "양곡관리법 시행령 일부개정령안 입법예고",
@@ -11244,23 +11176,6 @@
       "fileName": "(법령안) 실내공기질 관리법 시행규칙 일부개정령(안).pdf",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/10954756/236UC930G82WPLNFBIFK",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87844"
-    },
-    {
-      "noticeKey": "notice:87034:날짜미상",
-      "sequence": "87034",
-      "title": "신용협동조합법 시행령 일부개정령(안) 입법예고",
-      "lawClass": "대통령령",
-      "ministry": "금융위원회",
-      "noticeNo": "2026-337",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "2000000329642",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 신용협동조합법 시행령 일부개정령(안).hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10827128/L7L2GG2CW51IEE0PU3R6",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87034"
     },
     {
       "noticeKey": "notice:87514:날짜미상",
@@ -12657,23 +12572,6 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87508"
     },
     {
-      "noticeKey": "notice:87686:날짜미상",
-      "sequence": "87686",
-      "title": "산업안전보건법 시행령 일부개정령안 입법예고",
-      "lawClass": "대통령령",
-      "ministry": "고용노동부",
-      "noticeNo": "2026-362",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "2000000324886",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 산업안전보건법 시행령 일부개정령안(수정).hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10922782/XYZM4VTCYXZUXOUW203N",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87686"
-    },
-    {
       "noticeKey": "notice:87458:날짜미상",
       "sequence": "87458",
       "title": "산업안전보건법 시행령 일부개정령안 입법예고",
@@ -12689,6 +12587,23 @@
       "fileName": "(법령안) 산업안전보건법 시행령 일부개정령(안).pdf",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/10893200/7MM0K3RLRDPELAQRD7GT",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87458"
+    },
+    {
+      "noticeKey": "notice:87686:날짜미상",
+      "sequence": "87686",
+      "title": "산업안전보건법 시행령 일부개정령안 입법예고",
+      "lawClass": "대통령령",
+      "ministry": "고용노동부",
+      "noticeNo": "2026-362",
+      "announcedDate": "",
+      "startDate": "",
+      "endDate": "",
+      "status": "진행 중",
+      "mappingLbicId": "2000000324886",
+      "announceType": "TYPE5",
+      "fileName": "(법령안) 산업안전보건법 시행령 일부개정령안(수정).hwpx",
+      "fileUrl": "http://www.lawmaking.go.kr/file/download/10922782/XYZM4VTCYXZUXOUW203N",
+      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87686"
     },
     {
       "noticeKey": "notice:88898:날짜미상",
@@ -12725,23 +12640,6 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88742"
     },
     {
-      "noticeKey": "notice:87684:날짜미상",
-      "sequence": "87684",
-      "title": "산업안전보건법 시행규칙 일부개정령안 입법예고",
-      "lawClass": "부령",
-      "ministry": "고용노동부",
-      "noticeNo": "2026-363",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "2000000324996",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 산업안전보건법 시행규칙 일부개정령안(수정).hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10922798/Z0JH5Z905QFX1YSDIII0",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87684"
-    },
-    {
       "noticeKey": "notice:87456:날짜미상",
       "sequence": "87456",
       "title": "산업안전보건법 시행규칙 일부개정령안 입법예고",
@@ -12757,6 +12655,23 @@
       "fileName": "(법령안) 산업안전보건법 시행규칙 일부개정령(안).pdf",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/10893216/PWX1WI35RUGH78K9M2NS",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87456"
+    },
+    {
+      "noticeKey": "notice:87684:날짜미상",
+      "sequence": "87684",
+      "title": "산업안전보건법 시행규칙 일부개정령안 입법예고",
+      "lawClass": "부령",
+      "ministry": "고용노동부",
+      "noticeNo": "2026-363",
+      "announcedDate": "",
+      "startDate": "",
+      "endDate": "",
+      "status": "진행 중",
+      "mappingLbicId": "2000000324996",
+      "announceType": "TYPE5",
+      "fileName": "(법령안) 산업안전보건법 시행규칙 일부개정령안(수정).hwpx",
+      "fileUrl": "http://www.lawmaking.go.kr/file/download/10922798/Z0JH5Z905QFX1YSDIII0",
+      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87684"
     },
     {
       "noticeKey": "notice:88804:날짜미상",
@@ -12776,23 +12691,6 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88804"
     },
     {
-      "noticeKey": "notice:87682:날짜미상",
-      "sequence": "87682",
-      "title": "산업안전보건기준에 관한 규칙 일부개정령안 입법예고",
-      "lawClass": "부령",
-      "ministry": "고용노동부",
-      "noticeNo": "2026-364",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "2000000323260",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 산업안전보건기준에 관한 규칙 일부개정령안(수정).hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10922850/OA4WL5JHPBM6GVVE3I05",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87682"
-    },
-    {
       "noticeKey": "notice:87454:날짜미상",
       "sequence": "87454",
       "title": "산업안전보건기준에 관한 규칙 일부개정령안 입법예고",
@@ -12808,6 +12706,23 @@
       "fileName": "(법령안) 산업안전보건기준에 관한 규칙 일부개정령(안).pdf",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/10893288/WA7REELY8CTVNFIB6FWI",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87454"
+    },
+    {
+      "noticeKey": "notice:87682:날짜미상",
+      "sequence": "87682",
+      "title": "산업안전보건기준에 관한 규칙 일부개정령안 입법예고",
+      "lawClass": "부령",
+      "ministry": "고용노동부",
+      "noticeNo": "2026-364",
+      "announcedDate": "",
+      "startDate": "",
+      "endDate": "",
+      "status": "진행 중",
+      "mappingLbicId": "2000000323260",
+      "announceType": "TYPE5",
+      "fileName": "(법령안) 산업안전보건기준에 관한 규칙 일부개정령안(수정).hwpx",
+      "fileUrl": "http://www.lawmaking.go.kr/file/download/10922850/OA4WL5JHPBM6GVVE3I05",
+      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87682"
     },
     {
       "noticeKey": "notice:89412:날짜미상",
@@ -13386,40 +13301,6 @@
       "fileName": "(법령안) 부가가치세법 일부개정법률(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/10964104/OI40E9W0G4PBE9IFB087",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87934"
-    },
-    {
-      "noticeKey": "notice:87008:날짜미상",
-      "sequence": "87008",
-      "title": "복권 및 복권기금법 일부개정법률안 입법예고",
-      "lawClass": "법률",
-      "ministry": "기획예산처",
-      "noticeNo": "2026-116",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "0",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 복권 및 복권기금법 일부개정법률(안).pdf",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10826964/TGRWOY946I8AZ3531TQT",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87008"
-    },
-    {
-      "noticeKey": "notice:87006:날짜미상",
-      "sequence": "87006",
-      "title": "복권 및 복권기금법 시행령 일부개정령안 입법예고",
-      "lawClass": "대통령령",
-      "ministry": "기획예산처",
-      "noticeNo": "2026-117",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "0",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 복권 및 복권기금법 시행령 일부개정령(안).hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10826970/T9DFY4Q7EY2UVPD0OOUL",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87006"
     },
     {
       "noticeKey": "notice:88910:날짜미상",
@@ -17961,23 +17842,6 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87500"
     },
     {
-      "noticeKey": "notice:88302:날짜미상",
-      "sequence": "88302",
-      "title": "국가유산수리 등에 관한 법률 시행규칙 일부개정령안 입법예고",
-      "lawClass": "부령",
-      "ministry": "국가유산청",
-      "noticeNo": "2026-482",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "2000000329632",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 국가유산수리 등에 관한 법률 시행규칙 일부개정령(안).hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/11021932/T2EN6N0FCYD98F99WM09",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88302"
-    },
-    {
       "noticeKey": "notice:87904:날짜미상",
       "sequence": "87904",
       "title": "국가유산수리 등에 관한 법률 시행규칙 일부개정령안 입법예고",
@@ -17993,6 +17857,23 @@
       "fileName": "(법령안) 국가유산수리 등에 관한 법률 시행규칙 일부개정령(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/10970664/A46R0FWMZ4PQF8TX8Q7S",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87904"
+    },
+    {
+      "noticeKey": "notice:88302:날짜미상",
+      "sequence": "88302",
+      "title": "국가유산수리 등에 관한 법률 시행규칙 일부개정령안 입법예고",
+      "lawClass": "부령",
+      "ministry": "국가유산청",
+      "noticeNo": "2026-482",
+      "announcedDate": "",
+      "startDate": "",
+      "endDate": "",
+      "status": "진행 중",
+      "mappingLbicId": "2000000329632",
+      "announceType": "TYPE5",
+      "fileName": "(법령안) 국가유산수리 등에 관한 법률 시행규칙 일부개정령(안).hwpx",
+      "fileUrl": "http://www.lawmaking.go.kr/file/download/11021932/T2EN6N0FCYD98F99WM09",
+      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88302"
     },
     {
       "noticeKey": "notice:88834:날짜미상",
@@ -18095,23 +17976,6 @@
       "fileName": "(법령안) 국가유공자 등 예우 및 지원에 관한 법률 시행규칙 일부개정령(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/11110980/2A7K6NO9X4B0PM4XN354",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88846"
-    },
-    {
-      "noticeKey": "notice:87004:날짜미상",
-      "sequence": "87004",
-      "title": "국가보훈부와 그 소속기관 직제 시행규칙 일부개정령안 입법예고",
-      "lawClass": "부령",
-      "ministry": "국가보훈부",
-      "noticeNo": "2026-170",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "2000000327788",
-      "announceType": "TYPE5",
-      "fileName": "국가보훈부와 그 소속기관 직제 시행규칙 일부개정령안.hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10826194/LVVD8HK60ULNV6IHTDAX",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87004"
     },
     {
       "noticeKey": "notice:88062:날짜미상",
@@ -18760,23 +18624,6 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88250"
     },
     {
-      "noticeKey": "notice:87206:날짜미상",
-      "sequence": "87206",
-      "title": "과학기술정보통신부와 그 소속기관 직제 시행규칙 일부개정령안 입법예고",
-      "lawClass": "부령",
-      "ministry": "과학기술정보통신부",
-      "noticeNo": "2026-686",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "2000000328012",
-      "announceType": "TYPE5",
-      "fileName": "과학기술정보통신부와 그 소속기관 직제 시행규칙 일부개정령안.hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10847742/DWE4NUJ5GRRN6G7OWOVS",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87206"
-    },
-    {
       "noticeKey": "notice:87478:날짜미상",
       "sequence": "87478",
       "title": "과학기술정보통신부와 그 소속기관 직제 시행규칙 일부개정령안 입법예고",
@@ -18792,6 +18639,23 @@
       "fileName": "(법령안) 과학기술정보통신부와 그 소속기관 직제 시행규칙 일부개정령(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/10888676/Z6QQ8UNIDBZ87VPYRXAC",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87478"
+    },
+    {
+      "noticeKey": "notice:87206:날짜미상",
+      "sequence": "87206",
+      "title": "과학기술정보통신부와 그 소속기관 직제 시행규칙 일부개정령안 입법예고",
+      "lawClass": "부령",
+      "ministry": "과학기술정보통신부",
+      "noticeNo": "2026-686",
+      "announcedDate": "",
+      "startDate": "",
+      "endDate": "",
+      "status": "진행 중",
+      "mappingLbicId": "2000000328012",
+      "announceType": "TYPE5",
+      "fileName": "과학기술정보통신부와 그 소속기관 직제 시행규칙 일부개정령안.hwpx",
+      "fileUrl": "http://www.lawmaking.go.kr/file/download/10847742/DWE4NUJ5GRRN6G7OWOVS",
+      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87206"
     },
     {
       "noticeKey": "notice:87690:날짜미상",
