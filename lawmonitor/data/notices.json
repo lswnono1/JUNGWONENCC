@@ -1,7 +1,7 @@
 {
   "status": "ready",
   "source": "국민참여입법센터 공식 API",
-  "generatedAt": "2026-12-06T07:37:14.384451+00:00",
+  "generatedAt": "2026-12-06T20:33:33.203781+00:00",
   "range": {
     "from": "2026-06-06",
     "to": "2027-06-06"
@@ -3205,6 +3205,23 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89152"
     },
     {
+      "noticeKey": "notice:89110:2026-10-23",
+      "sequence": "89110",
+      "title": "중소기업 기술혁신 촉진법 시행령 일부개정령안 입법예고",
+      "lawClass": "대통령령",
+      "ministry": "중소벤처기업부",
+      "noticeNo": "2026-593",
+      "announcedDate": "2026-10-23",
+      "startDate": "2026-10-23",
+      "endDate": "",
+      "status": "진행 중",
+      "mappingLbicId": "2000000331684",
+      "announceType": "TYPE5",
+      "fileName": "(법령안) 중소기업 기술혁신 촉진법 시행령 일부개정령(안).hwpx",
+      "fileUrl": "http://www.lawmaking.go.kr/file/download/11168694/1AZYR7XXGRKKWMY72HFR",
+      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89110"
+    },
+    {
       "noticeKey": "notice:89108:2026-10-23",
       "sequence": "89108",
       "title": "정신건강증진 및 정신질환자 복지서비스 지원에 관한 시행규칙 일부개정령안 입법예고",
@@ -3356,23 +3373,6 @@
       "fileName": "(법령안) 공공재정 부정청구 금지 및 부정이익 환수 등에 관한 법률 시행령 일부개정령(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/11169062/FT0RRSOH7S1C3LTJ41N6",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89194"
-    },
-    {
-      "noticeKey": "notice:89110:2026-10-23",
-      "sequence": "89110",
-      "title": "[진행]중소기업 기술혁신 촉진법 시행령 일부개정령안 입법예고",
-      "lawClass": "대통령령",
-      "ministry": "중소벤처기업부",
-      "noticeNo": "2026-593",
-      "announcedDate": "2026-10-23",
-      "startDate": "2026-10-23",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "2000000331684",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 중소기업 기술혁신 촉진법 시행령 일부개정령(안).hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/11168694/1AZYR7XXGRKKWMY72HFR",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89110"
     },
     {
       "noticeKey": "notice:89160:2026-10-23",
@@ -20868,6 +20868,23 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89350"
     },
     {
+      "noticeKey": "notice:89802:날짜미상",
+      "sequence": "89802",
+      "title": "[진행]해운법 시행령 일부개정령안 재입법예고",
+      "lawClass": "대통령령",
+      "ministry": "해양수산부",
+      "noticeNo": "2026-1544",
+      "announcedDate": "",
+      "startDate": "",
+      "endDate": "2026-12-14",
+      "status": "진행 중",
+      "mappingLbicId": "0",
+      "announceType": "TYPE5",
+      "fileName": "(법령안) 해운법 시행령 일부개정령(안).hwpx",
+      "fileUrl": "http://www.lawmaking.go.kr/file/download/11290828/SRBRP9NWOEYKQCZZ78DT",
+      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89802"
+    },
+    {
       "noticeKey": "notice:89694:날짜미상",
       "sequence": "89694",
       "title": "[진행]학교급식법 시행령 일부개정령안 입법예고",
@@ -20985,6 +21002,23 @@
       "fileName": "(법령안) 철도산업발전기본법 시행령 일부개정령(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/11205380/5VTJBORKZZ17KD2O9K9R",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89388"
+    },
+    {
+      "noticeKey": "notice:89772:날짜미상",
+      "sequence": "89772",
+      "title": "[진행]참전유공자 예우 및 단체설립에 관한 법률 시행령 일부개정령안 입법예고",
+      "lawClass": "대통령령",
+      "ministry": "국가보훈부",
+      "noticeNo": "2026-314",
+      "announcedDate": "",
+      "startDate": "",
+      "endDate": "2026-12-21",
+      "status": "진행 중",
+      "mappingLbicId": "0",
+      "announceType": "TYPE5",
+      "fileName": "(법령안) 참전유공자 예우 및 단체설립에 관한 법률 시행령 일부개정령(안).hwpx",
+      "fileUrl": "http://www.lawmaking.go.kr/file/download/11289964/CG2FG0QC7CMNCNLVDT54",
+      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89772"
     },
     {
       "noticeKey": "notice:89314:날짜미상",
@@ -21225,6 +21259,23 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89304"
     },
     {
+      "noticeKey": "notice:89780:날짜미상",
+      "sequence": "89780",
+      "title": "[진행]지방공무원 징계규칙 일부개정법률안 입법예고",
+      "lawClass": "법률",
+      "ministry": "행정안전부",
+      "noticeNo": "2026-1548",
+      "announcedDate": "",
+      "startDate": "",
+      "endDate": "",
+      "status": "진행 중",
+      "mappingLbicId": "0",
+      "announceType": "TYPE5",
+      "fileName": "(법령안) 지방공무원 징계규칙 일부개정법률(안).hwpx",
+      "fileUrl": "http://www.lawmaking.go.kr/file/download/11289910/2HK3JH2EPHW4VCF3GGAI",
+      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89780"
+    },
+    {
       "noticeKey": "notice:89302:날짜미상",
       "sequence": "89302",
       "title": "[진행]지뢰의 제거 등 지뢰대응활동에 관한 법률 시행령 일부개정령안 입법예고",
@@ -21240,6 +21291,23 @@
       "fileName": "(법령안) 지뢰의 제거 등 지뢰대응활동에 관한 법률 시행령 일부개정령(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/11202080/NC783B147WRN2Y30CCOE",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89302"
+    },
+    {
+      "noticeKey": "notice:89798:날짜미상",
+      "sequence": "89798",
+      "title": "[진행]중국산 아연 및 아연합금 표면처리 냉간압연 제품에 대한 덤핑방지관세 부과에 관한 규칙 제정안 입법예고",
+      "lawClass": "부령",
+      "ministry": "재정경제부",
+      "noticeNo": "2026-290",
+      "announcedDate": "",
+      "startDate": "",
+      "endDate": "2026-12-21",
+      "status": "진행 중",
+      "mappingLbicId": "0",
+      "announceType": "TYPE5",
+      "fileName": "(법령안) 중국산 아연 및 아연합금 표면처리 냉간압연 제품에 대한 덤핑방지관세 부과에 관한 규칙 제정(안).hwpx",
+      "fileUrl": "http://www.lawmaking.go.kr/file/download/11288086/4ER3WMAVYENT6BMP4HDH",
+      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89798"
     },
     {
       "noticeKey": "notice:89766:날짜미상",
@@ -21616,6 +21684,40 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89326"
     },
     {
+      "noticeKey": "notice:89784:날짜미상",
+      "sequence": "89784",
+      "title": "[진행]수산식품산업의 육성 및 지원에 관한 법률 시행령 일부개정령안 입법예고",
+      "lawClass": "대통령령",
+      "ministry": "해양수산부",
+      "noticeNo": "2026-1541",
+      "announcedDate": "",
+      "startDate": "",
+      "endDate": "",
+      "status": "진행 중",
+      "mappingLbicId": "0",
+      "announceType": "TYPE5",
+      "fileName": "(법령안) 수산식품산업의 육성 및 지원에 관한 법률 시행령 일부개정령(안).hwpx",
+      "fileUrl": "http://www.lawmaking.go.kr/file/download/11290282/XFZFTC402YAH9VL5VHFR",
+      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89784"
+    },
+    {
+      "noticeKey": "notice:89782:날짜미상",
+      "sequence": "89782",
+      "title": "[진행]수산식품산업의 육성 및 지원에 관한 법률 시행규칙 일부개정령안 입법예고",
+      "lawClass": "부령",
+      "ministry": "해양수산부",
+      "noticeNo": "2026-1542",
+      "announcedDate": "",
+      "startDate": "",
+      "endDate": "",
+      "status": "진행 중",
+      "mappingLbicId": "0",
+      "announceType": "TYPE5",
+      "fileName": "(법령안) 수산식품산업의 육성 및 지원에 관한 법률 시행규칙 일부개정령(안).hwpx",
+      "fileUrl": "http://www.lawmaking.go.kr/file/download/11290710/ECG4E4V897ZJUMMFWO8F",
+      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89782"
+    },
+    {
       "noticeKey": "notice:89404:날짜미상",
       "sequence": "89404",
       "title": "[진행]소방공무원 임용령 일부개정령안 입법예고",
@@ -21718,6 +21820,23 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89708"
     },
     {
+      "noticeKey": "notice:89786:날짜미상",
+      "sequence": "89786",
+      "title": "[진행]부패방지 및 국민권익위원회의 설치와 운영에 관한 법률 시행령 일부개정령안 입법예고",
+      "lawClass": "대통령령",
+      "ministry": "국민권익위원회",
+      "noticeNo": "2026-129",
+      "announcedDate": "",
+      "startDate": "",
+      "endDate": "",
+      "status": "진행 중",
+      "mappingLbicId": "0",
+      "announceType": "TYPE5",
+      "fileName": "(법령안) 부패방지 및 국민권익위원회의 설치와 운영에 관한 법률 시행령 일부개정령(안).hwpx",
+      "fileUrl": "http://www.lawmaking.go.kr/file/download/11288218/74UXAG8KHFT92LB8JRKF",
+      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89786"
+    },
+    {
       "noticeKey": "notice:89732:날짜미상",
       "sequence": "89732",
       "title": "[진행]부동산개발업의 관리 및 육성에 관한 법률 시행령 일부개정령안 입법예고",
@@ -21767,6 +21886,23 @@
       "fileName": "(법령안) 보훈보상대상자 지원에 관한 법률 시행령 일부개정령(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/11206764/A0FNB3LUW30AFUQI3790",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89338"
+    },
+    {
+      "noticeKey": "notice:89774:날짜미상",
+      "sequence": "89774",
+      "title": "[진행]보훈보상대상자 지원에 관한 법률 시행령 일부개정령안 입법예고",
+      "lawClass": "대통령령",
+      "ministry": "국가보훈부",
+      "noticeNo": "2026-313",
+      "announcedDate": "",
+      "startDate": "",
+      "endDate": "2026-12-21",
+      "status": "진행 중",
+      "mappingLbicId": "0",
+      "announceType": "TYPE5",
+      "fileName": "(법령안) 보훈보상대상자 지원에 관한 법률 시행령 일부개정령(안).hwpx",
+      "fileUrl": "http://www.lawmaking.go.kr/file/download/11289956/YPGTXODGW9MASNGBYX21",
+      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89774"
     },
     {
       "noticeKey": "notice:89336:날짜미상",
@@ -21886,6 +22022,23 @@
       "fileName": "(법령안) 독점규제 및 공정거래에 관한 법률 시행령 일부개정령(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/11209202/IDNDK0PCG9DC1S1UEJYX",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89344"
+    },
+    {
+      "noticeKey": "notice:89778:날짜미상",
+      "sequence": "89778",
+      "title": "[진행]독립유공자예우에 관한 법률 시행령 일부개정령안 입법예고",
+      "lawClass": "대통령령",
+      "ministry": "국가보훈부",
+      "noticeNo": "2026-311",
+      "announcedDate": "",
+      "startDate": "",
+      "endDate": "2026-12-21",
+      "status": "진행 중",
+      "mappingLbicId": "0",
+      "announceType": "TYPE5",
+      "fileName": "(법령안) 독립유공자예우에 관한 법률 시행령 일부개정령(안).hwpx",
+      "fileUrl": "http://www.lawmaking.go.kr/file/download/11289914/RURC2B2KJ24JYIANDKKO",
+      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89778"
     },
     {
       "noticeKey": "notice:89410:날짜미상",
@@ -22143,6 +22296,23 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89340"
     },
     {
+      "noticeKey": "notice:89776:날짜미상",
+      "sequence": "89776",
+      "title": "[진행]국가유공자 등 예우 및 지원에 관한 법률 시행령 일부개정령안 입법예고",
+      "lawClass": "대통령령",
+      "ministry": "국가보훈부",
+      "noticeNo": "2026-312",
+      "announcedDate": "",
+      "startDate": "",
+      "endDate": "2026-12-21",
+      "status": "진행 중",
+      "mappingLbicId": "0",
+      "announceType": "TYPE5",
+      "fileName": "(법령안) 국가유공자 등 예우 및 지원에 관한 법률 시행령 일부개정령(안).hwpx",
+      "fileUrl": "http://www.lawmaking.go.kr/file/download/11289926/699NMLZYTOC0USA3QLKO",
+      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89776"
+    },
+    {
       "noticeKey": "notice:89272:날짜미상",
       "sequence": "89272",
       "title": "[진행]국가보훈대상자 의료지원에 관한 규칙 일부개정령안 입법예고",
@@ -22158,6 +22328,23 @@
       "fileName": "(법령안) 국가보훈대상자 의료지원에 관한 규칙 일부개정령(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/11189292/U41IUZA0URMSF7591E6K",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89272"
+    },
+    {
+      "noticeKey": "notice:89794:날짜미상",
+      "sequence": "89794",
+      "title": "[진행]국가공무원 복무규정 일부개정령안 입법예고",
+      "lawClass": "대통령령",
+      "ministry": "인사혁신처",
+      "noticeNo": "2026-658",
+      "announcedDate": "",
+      "startDate": "",
+      "endDate": "",
+      "status": "진행 중",
+      "mappingLbicId": "0",
+      "announceType": "TYPE5",
+      "fileName": "(법령안) 국가공무원 복무규정 일부개정령(안).hwpx",
+      "fileUrl": "http://www.lawmaking.go.kr/file/download/11288284/D46OJUHKRVF870X0NGSO",
+      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89794"
     },
     {
       "noticeKey": "notice:89746:날짜미상",
@@ -22294,6 +22481,40 @@
       "fileName": "(법령안) 공공기관의 정보공개에 관한 법률 일부개정법률(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/11209164/IDM19NT67GR4QGTFJA8P",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89396"
+    },
+    {
+      "noticeKey": "notice:89800:날짜미상",
+      "sequence": "89800",
+      "title": "[진행]공공기관의 운영에 관한 법률 시행령 일부개정령안 입법예고",
+      "lawClass": "대통령령",
+      "ministry": "재정경제부",
+      "noticeNo": "2026-288",
+      "announcedDate": "",
+      "startDate": "",
+      "endDate": "2026-12-21",
+      "status": "진행 중",
+      "mappingLbicId": "2000000333368",
+      "announceType": "TYPE5",
+      "fileName": "(법령안) 공공기관의 운영에 관한 법률 시행령 일부개정령(안).hwpx",
+      "fileUrl": "http://www.lawmaking.go.kr/file/download/11290742/D2KKJBEC1GBCIIKED6RY",
+      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89800"
+    },
+    {
+      "noticeKey": "notice:89796:날짜미상",
+      "sequence": "89796",
+      "title": "[진행]고엽제후유의증 등 환자지원 및 단체설립에 관한 법률 시행령 일부개정령안 입법예고",
+      "lawClass": "대통령령",
+      "ministry": "국가보훈부",
+      "noticeNo": "2026-315",
+      "announcedDate": "",
+      "startDate": "",
+      "endDate": "2026-12-21",
+      "status": "진행 중",
+      "mappingLbicId": "0",
+      "announceType": "TYPE5",
+      "fileName": "(법령안) 고엽제후유의증 등 환자지원 및 단체설립에 관한 법률 시행령 일부개정령(안).hwpx",
+      "fileUrl": "http://www.lawmaking.go.kr/file/download/11289944/PG03P5PRKS6N1HKO0237",
+      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89796"
     },
     {
       "noticeKey": "notice:89698:날짜미상",
