@@ -1,10 +1,10 @@
 {
   "status": "ready",
   "source": "국민참여입법센터 공식 API",
-  "generatedAt": "2026-12-06T20:33:33.203781+00:00",
+  "generatedAt": "2026-12-07T08:17:21.772809+00:00",
   "range": {
-    "from": "2026-06-06",
-    "to": "2027-06-06"
+    "from": "2026-06-07",
+    "to": "2027-06-07"
   },
   "requestCount": 33,
   "records": [
@@ -325,7 +325,7 @@
       "startDate": "2026-11-27",
       "endDate": "2026-12-24",
       "status": "진행 중",
-      "mappingLbicId": "0",
+      "mappingLbicId": "2000000332382",
       "announceType": "TYPE5",
       "fileName": "(법령안) 국민건강보험법 시행규칙 일부개정령(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/11260958/2DUUZO9HKPEAQYP2YU7T",
@@ -5517,23 +5517,6 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87140"
     },
     {
-      "noticeKey": "notice:88360:날짜미상",
-      "sequence": "88360",
-      "title": "해양수산부와 그 소속기관 직제 시행규칙 일부개정령안 입법예고",
-      "lawClass": "부령",
-      "ministry": "해양수산부",
-      "noticeNo": "2026-1292",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "2000000330944",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 해양수산부와 그 소속기관 직제 시행규칙 일부개정령(안).hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/11034590/W7TCRA7UWES1N8WFY739",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88360"
-    },
-    {
       "noticeKey": "notice:87990:날짜미상",
       "sequence": "87990",
       "title": "해양수산부와 그 소속기관 직제 시행규칙 일부개정령안 입법예고",
@@ -5549,6 +5532,23 @@
       "fileName": "(법령안) 해양수산부와 그 소속기관 직제 시행규칙 일부개정령(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/10973350/DOPC3ACDGLE0N7WNS3SP",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87990"
+    },
+    {
+      "noticeKey": "notice:88360:날짜미상",
+      "sequence": "88360",
+      "title": "해양수산부와 그 소속기관 직제 시행규칙 일부개정령안 입법예고",
+      "lawClass": "부령",
+      "ministry": "해양수산부",
+      "noticeNo": "2026-1292",
+      "announcedDate": "",
+      "startDate": "",
+      "endDate": "",
+      "status": "진행 중",
+      "mappingLbicId": "2000000330944",
+      "announceType": "TYPE5",
+      "fileName": "(법령안) 해양수산부와 그 소속기관 직제 시행규칙 일부개정령(안).hwpx",
+      "fileUrl": "http://www.lawmaking.go.kr/file/download/11034590/W7TCRA7UWES1N8WFY739",
+      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88360"
     },
     {
       "noticeKey": "notice:88144:날짜미상",
@@ -9682,23 +9682,6 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87330"
     },
     {
-      "noticeKey": "notice:88366:날짜미상",
-      "sequence": "88366",
-      "title": "인사혁신처와 그 소속기관 직제 시행규칙 일부개정령안 입법예고",
-      "lawClass": "총리령",
-      "ministry": "인사혁신처",
-      "noticeNo": "2026-470",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "2000000330334",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 인사혁신처와 그 소속기관 직제 시행규칙 일부개정령(안).hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/11038548/3G7Z0E9YIQVY01HQ8URD",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88366"
-    },
-    {
       "noticeKey": "notice:88044:날짜미상",
       "sequence": "88044",
       "title": "인사혁신처와 그 소속기관 직제 시행규칙 일부개정령안 입법예고",
@@ -9714,6 +9697,23 @@
       "fileName": "(법령안) 인사혁신처와 그 소속기관 직제 시행규칙 일부개정령(안).pdf",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/10973566/ZPLH8HNLR3X7YRZSLUU9",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88044"
+    },
+    {
+      "noticeKey": "notice:88366:날짜미상",
+      "sequence": "88366",
+      "title": "인사혁신처와 그 소속기관 직제 시행규칙 일부개정령안 입법예고",
+      "lawClass": "총리령",
+      "ministry": "인사혁신처",
+      "noticeNo": "2026-470",
+      "announcedDate": "",
+      "startDate": "",
+      "endDate": "",
+      "status": "진행 중",
+      "mappingLbicId": "2000000330334",
+      "announceType": "TYPE5",
+      "fileName": "(법령안) 인사혁신처와 그 소속기관 직제 시행규칙 일부개정령(안).hwpx",
+      "fileUrl": "http://www.lawmaking.go.kr/file/download/11038548/3G7Z0E9YIQVY01HQ8URD",
+      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88366"
     },
     {
       "noticeKey": "notice:88582:날짜미상",
@@ -10107,6 +10107,23 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88132"
     },
     {
+      "noticeKey": "notice:88002:날짜미상",
+      "sequence": "88002",
+      "title": "원자력안전법 시행령 일부개정령안 입법예고",
+      "lawClass": "대통령령",
+      "ministry": "원자력안전위원회",
+      "noticeNo": "2026-73",
+      "announcedDate": "",
+      "startDate": "",
+      "endDate": "",
+      "status": "진행 중",
+      "mappingLbicId": "2000000331070",
+      "announceType": "TYPE5",
+      "fileName": "(법령안) 원자력안전법 시행령 일부개정령(안).pdf",
+      "fileUrl": "http://www.lawmaking.go.kr/file/download/10974606/8BLA704A1P1AVQ6S5BN7",
+      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88002"
+    },
+    {
       "noticeKey": "notice:87800:날짜미상",
       "sequence": "87800",
       "title": "원자력안전법 시행령 일부개정령안 입법예고",
@@ -10117,7 +10134,7 @@
       "startDate": "",
       "endDate": "",
       "status": "진행 중",
-      "mappingLbicId": "0",
+      "mappingLbicId": "2000000331070",
       "announceType": "TYPE5",
       "fileName": "(법령안) 원자력안전법 시행령 일부개정령(안)#2.hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/10935064/0OAVMAEPB6CB8ZQV62B9",
@@ -10141,23 +10158,6 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87648"
     },
     {
-      "noticeKey": "notice:88002:날짜미상",
-      "sequence": "88002",
-      "title": "원자력안전법 시행령 일부개정령안 입법예고",
-      "lawClass": "대통령령",
-      "ministry": "원자력안전위원회",
-      "noticeNo": "2026-73",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "2000000329604",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 원자력안전법 시행령 일부개정령(안).pdf",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10974606/8BLA704A1P1AVQ6S5BN7",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88002"
-    },
-    {
       "noticeKey": "notice:88684:날짜미상",
       "sequence": "88684",
       "title": "원자력안전법 시행령 일부개정령안 입법예고",
@@ -10173,6 +10173,23 @@
       "fileName": "(법령안) 원자력안전법 시행령 일부개정령(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/11079752/PXZ8U801SFU0FB5TM7D2",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88684"
+    },
+    {
+      "noticeKey": "notice:88000:날짜미상",
+      "sequence": "88000",
+      "title": "원자력안전법 시행규칙 일부개정령안 입법예고",
+      "lawClass": "총리령",
+      "ministry": "원자력안전위원회",
+      "noticeNo": "2026-74",
+      "announcedDate": "",
+      "startDate": "",
+      "endDate": "",
+      "status": "진행 중",
+      "mappingLbicId": "2000000329616",
+      "announceType": "TYPE5",
+      "fileName": "(법령안) 원자력안전법 시행규칙 일부개정령(안).pdf",
+      "fileUrl": "http://www.lawmaking.go.kr/file/download/10973626/ECZWNPX5W4P5L3N2DF55",
+      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88000"
     },
     {
       "noticeKey": "notice:87798:날짜미상",
@@ -10207,23 +10224,6 @@
       "fileName": "(법령안) 원자력안전법 시행규칙 일부개정령(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/10928232/OLWZHCPEHJ4SJ395YVVA",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87726"
-    },
-    {
-      "noticeKey": "notice:88000:날짜미상",
-      "sequence": "88000",
-      "title": "원자력안전법 시행규칙 일부개정령안 입법예고",
-      "lawClass": "총리령",
-      "ministry": "원자력안전위원회",
-      "noticeNo": "2026-74",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "2000000329616",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 원자력안전법 시행규칙 일부개정령(안).pdf",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10973626/ECZWNPX5W4P5L3N2DF55",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88000"
     },
     {
       "noticeKey": "notice:88682:날짜미상",
@@ -12011,23 +12011,6 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87470"
     },
     {
-      "noticeKey": "notice:88334:날짜미상",
-      "sequence": "88334",
-      "title": "성평등가족부 직제 시행규칙 일부개정령안 입법예고",
-      "lawClass": "부령",
-      "ministry": "성평등가족부",
-      "noticeNo": "2026-150",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "2000000331110",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 성평등가족부 직제 시행규칙 일부개정령(안).hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/11039112/KZCYS503O4Q70TKMDGYL",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88334"
-    },
-    {
       "noticeKey": "notice:87992:날짜미상",
       "sequence": "87992",
       "title": "성평등가족부 직제 시행규칙 일부개정령안 입법예고",
@@ -12043,6 +12026,23 @@
       "fileName": "(법령안) 성평등가족부 직제 시행규칙 일부개정령(안).pdf",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/10973458/2XMO8ADUYM06NOG8540R",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87992"
+    },
+    {
+      "noticeKey": "notice:88334:날짜미상",
+      "sequence": "88334",
+      "title": "성평등가족부 직제 시행규칙 일부개정령안 입법예고",
+      "lawClass": "부령",
+      "ministry": "성평등가족부",
+      "noticeNo": "2026-150",
+      "announcedDate": "",
+      "startDate": "",
+      "endDate": "",
+      "status": "진행 중",
+      "mappingLbicId": "2000000331110",
+      "announceType": "TYPE5",
+      "fileName": "(법령안) 성평등가족부 직제 시행규칙 일부개정령(안).hwpx",
+      "fileUrl": "http://www.lawmaking.go.kr/file/download/11039112/KZCYS503O4Q70TKMDGYL",
+      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88334"
     },
     {
       "noticeKey": "notice:87216:날짜미상",
@@ -12939,7 +12939,7 @@
       "startDate": "",
       "endDate": "2026-10-27",
       "status": "종료",
-      "mappingLbicId": "0",
+      "mappingLbicId": "2000000330398",
       "announceType": "TYPE5",
       "fileName": "(법령안) 사회적기업 육성법 시행규칙 일부개정령(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/11076078/PG02I0ZEYMURM5NDSGPW",
@@ -17247,23 +17247,6 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87270"
     },
     {
-      "noticeKey": "notice:87840:날짜미상",
-      "sequence": "87840",
-      "title": "국방부와 그 소속기관 직제 일부개정령안 입법예고",
-      "lawClass": "대통령령",
-      "ministry": "행정안전부",
-      "noticeNo": "2026-906",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "2000000329160",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 국방부와 그 소속기관 직제 일부개정령(안).hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10952820/YDK73CX9AEUTSY0UFMJG",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87840"
-    },
-    {
       "noticeKey": "notice:87998:날짜미상",
       "sequence": "87998",
       "title": "국방부와 그 소속기관 직제 일부개정령안 입법예고",
@@ -17279,6 +17262,23 @@
       "fileName": "(법령안) 국방부와 그 소속기관 직제 일부개정령(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/10974578/59NGCXK4OLUWONJ3DRLX",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87998"
+    },
+    {
+      "noticeKey": "notice:87840:날짜미상",
+      "sequence": "87840",
+      "title": "국방부와 그 소속기관 직제 일부개정령안 입법예고",
+      "lawClass": "대통령령",
+      "ministry": "행정안전부",
+      "noticeNo": "2026-906",
+      "announcedDate": "",
+      "startDate": "",
+      "endDate": "",
+      "status": "진행 중",
+      "mappingLbicId": "2000000329160",
+      "announceType": "TYPE5",
+      "fileName": "(법령안) 국방부와 그 소속기관 직제 일부개정령(안).hwpx",
+      "fileUrl": "http://www.lawmaking.go.kr/file/download/10952820/YDK73CX9AEUTSY0UFMJG",
+      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87840"
     },
     {
       "noticeKey": "notice:87920:날짜미상",
@@ -22160,23 +22160,6 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89408"
     },
     {
-      "noticeKey": "notice:89740:날짜미상",
-      "sequence": "89740",
-      "title": "[진행]기타공공기관 계약사무 운영규정 일부개정령안 입법예고",
-      "lawClass": "대통령령",
-      "ministry": "재정경제부",
-      "noticeNo": "2026-287",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "0",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 기타공공기관 계약사무 운영규정 일부개정령(안).hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/11278934/TCTHRP2I5FKA9DVKKBTX",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89740"
-    },
-    {
       "noticeKey": "notice:89710:날짜미상",
       "sequence": "89710",
       "title": "[진행]기초학력 보장법 시행령 일부개정령안 입법예고",
@@ -22272,7 +22255,7 @@
       "startDate": "",
       "endDate": "",
       "status": "진행 중",
-      "mappingLbicId": "0",
+      "mappingLbicId": "2000000333364",
       "announceType": "TYPE5",
       "fileName": "(법령안) 국가인권위원회와 그 소속기관 직제 일부개정령(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/11272134/67A11689NQB8SHMWSWVL",
@@ -22340,7 +22323,7 @@
       "startDate": "",
       "endDate": "",
       "status": "진행 중",
-      "mappingLbicId": "0",
+      "mappingLbicId": "2000000332906",
       "announceType": "TYPE5",
       "fileName": "(법령안) 국가공무원 복무규정 일부개정령(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/11288284/D46OJUHKRVF870X0NGSO",
@@ -22527,7 +22510,7 @@
       "startDate": "",
       "endDate": "",
       "status": "진행 중",
-      "mappingLbicId": "0",
+      "mappingLbicId": "2000000333574",
       "announceType": "TYPE5",
       "fileName": "(법령안) 경찰청과 그 소속기관 직제 일부개정령(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/11272330/OW8J4RNY2CDY5Y5DIXUR",
