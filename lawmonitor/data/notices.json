@@ -1,12 +1,12 @@
 {
   "status": "ready",
   "source": "국민참여입법센터 공식 API",
-  "generatedAt": "2026-12-12T09:38:26.041545+00:00",
+  "generatedAt": "2026-12-13T04:28:56.820669+00:00",
   "range": {
-    "from": "2026-06-12",
-    "to": "2027-06-12"
+    "from": "2026-06-13",
+    "to": "2027-06-13"
   },
-  "requestCount": 34,
+  "requestCount": 33,
   "records": [
     {
       "noticeKey": "notice:89914:2026-12-11",
@@ -5755,23 +5755,6 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87418"
     },
     {
-      "noticeKey": "notice:88504:날짜미상",
-      "sequence": "88504",
-      "title": "행정안전부와 그 소속기관 직제 시행규칙 일부개정령안 입법예고",
-      "lawClass": "부령",
-      "ministry": "행정안전부",
-      "noticeNo": "2026-1138",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "2000000331386",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 행정안전부와 그 소속기관 직제 시행규칙 일부개정령(안).hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/11052610/VLNA7KOG73EZCN1FBC34",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88504"
-    },
-    {
       "noticeKey": "notice:88108:날짜미상",
       "sequence": "88108",
       "title": "행정안전부와 그 소속기관 직제 시행규칙 일부개정령안 입법예고",
@@ -5787,6 +5770,23 @@
       "fileName": "(법령안) 행정안전부와 그 소속기관 직제 시행규칙 일부개정령(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/10987406/C49WJYJ0KBNYGDMTMIVD",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88108"
+    },
+    {
+      "noticeKey": "notice:88504:날짜미상",
+      "sequence": "88504",
+      "title": "행정안전부와 그 소속기관 직제 시행규칙 일부개정령안 입법예고",
+      "lawClass": "부령",
+      "ministry": "행정안전부",
+      "noticeNo": "2026-1138",
+      "announcedDate": "",
+      "startDate": "",
+      "endDate": "",
+      "status": "진행 중",
+      "mappingLbicId": "2000000331386",
+      "announceType": "TYPE5",
+      "fileName": "(법령안) 행정안전부와 그 소속기관 직제 시행규칙 일부개정령(안).hwpx",
+      "fileUrl": "http://www.lawmaking.go.kr/file/download/11052610/VLNA7KOG73EZCN1FBC34",
+      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88504"
     },
     {
       "noticeKey": "notice:88800:날짜미상",
@@ -7472,23 +7472,6 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87166"
     },
     {
-      "noticeKey": "notice:87086:날짜미상",
-      "sequence": "87086",
-      "title": "진실화해를위한과거사정리기본법 시행령 일부개정령안 입법예고",
-      "lawClass": "대통령령",
-      "ministry": "진실화해를위한과거사정리위원회",
-      "noticeNo": "2026-19",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "2000000327984",
-      "announceType": "TYPE5",
-      "fileName": "진실ㆍ화해를 위한 과거사정리 기본법 시행령 일부개정령안.hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10843184/5WEHC6ML2DCS44ACZLTY",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87086"
-    },
-    {
       "noticeKey": "notice:88528:날짜미상",
       "sequence": "88528",
       "title": "진술조력인의 선정 등에 관한 규칙 일부개정령안 입법예고",
@@ -8575,23 +8558,6 @@
       "fileName": "(법령안) 조달청과 그 소속기관 직제 시행규칙 일부개정령(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/10885216/DO5PB8L73NN0QFXDG5SX",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87348"
-    },
-    {
-      "noticeKey": "notice:87150:날짜미상",
-      "sequence": "87150",
-      "title": "조달청과 그 소속기관 직제 시행규칙 일부개정령안 입법예고",
-      "lawClass": "부령",
-      "ministry": "조달청",
-      "noticeNo": "2026-278",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "2000000327546",
-      "announceType": "TYPE5",
-      "fileName": "조달청과 그 소속기관 직제 시행규칙 일부개정령안.hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10831928/UCAIRF8A0ZNUXN5H84S2",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87150"
     },
     {
       "noticeKey": "notice:88042:날짜미상",
@@ -11756,40 +11722,6 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87908"
     },
     {
-      "noticeKey": "notice:87080:날짜미상",
-      "sequence": "87080",
-      "title": "수소경제 육성 및 수소 안전관리에 관한 법률 시행령 일부개정령안 입법예고",
-      "lawClass": "대통령령",
-      "ministry": "기후에너지환경부",
-      "noticeNo": "2026-580",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "2000000328010",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 수소경제 육성 및 수소 안전관리에 관한 법률 시행령 일부개정령(안).pdf",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10842616/NLPWZW0ZFU0RMBO89J72",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87080"
-    },
-    {
-      "noticeKey": "notice:87078:날짜미상",
-      "sequence": "87078",
-      "title": "수소경제 육성 및 수소 안전관리에 관한 법률 시행규칙 일부개정령안 입법예고",
-      "lawClass": "부령",
-      "ministry": "기후에너지환경부",
-      "noticeNo": "2026-581",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "0",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 수소경제 육성 및 수소 안전관리에 관한 법률 시행규칙 일부개정령(안).hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10842634/CRI2HVRD9UQKT4JS4EMJ",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87078"
-    },
-    {
       "noticeKey": "notice:88224:날짜미상",
       "sequence": "88224",
       "title": "수산업협동조합법 시행령 일부개정령안 재입법예고",
@@ -13796,23 +13728,6 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87420"
     },
     {
-      "noticeKey": "notice:87144:날짜미상",
-      "sequence": "87144",
-      "title": "병무청과 그 소속기관 직제 시행규칙 일부개정령안 입법예고",
-      "lawClass": "부령",
-      "ministry": "병무청",
-      "noticeNo": "2026-64",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "2000000328356",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 병무청과 그 소속기관 직제 시행규칙 일부개정령(안).pdf",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10842586/28FDTEIY8DARNLZ2QI54",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87144"
-    },
-    {
       "noticeKey": "notice:88622:날짜미상",
       "sequence": "88622",
       "title": "별정우체국직원 인사규칙 일부개정령안 입법예고",
@@ -14763,23 +14678,6 @@
       "fileName": "(법령안) 물류시설의 개발 및 운영에 관한 법률 시행규칙 일부개정령(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/11022258/4R5UWUNX39AQ7G9T3IXL",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88304"
-    },
-    {
-      "noticeKey": "notice:87088:날짜미상",
-      "sequence": "87088",
-      "title": "물가안정에 관한 법률 시행령 일부개정령안 입법예고",
-      "lawClass": "대통령령",
-      "ministry": "재정경제부",
-      "noticeNo": "2026-174",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "2000000327680",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 물가안정에 관한 법률 시행령 일부개정령(안).pdf",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10842870/6V8HRI2QXF76T43VHA75",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87088"
     },
     {
       "noticeKey": "notice:87978:날짜미상",
@@ -15802,23 +15700,6 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88400"
     },
     {
-      "noticeKey": "notice:87146:날짜미상",
-      "sequence": "87146",
-      "title": "농지법 시행규칙 일부개정령안 입법예고",
-      "lawClass": "부령",
-      "ministry": "농림축산식품부",
-      "noticeNo": "2026-349",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "0",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 농지법 시행규칙 일부개정령(안).pdf",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10842782/AI0BHZG3NN7OE6LXHZYW",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87146"
-    },
-    {
       "noticeKey": "notice:87896:날짜미상",
       "sequence": "87896",
       "title": "농지법 시행규칙 일부개정령안 입법예고",
@@ -15887,23 +15768,6 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87932"
     },
     {
-      "noticeKey": "notice:87148:날짜미상",
-      "sequence": "87148",
-      "title": "농어촌정비법 시행령 일부개정령안 입법예고",
-      "lawClass": "대통령령",
-      "ministry": "농림축산식품부",
-      "noticeNo": "2026-343",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "2000000325304",
-      "announceType": "TYPE5",
-      "fileName": "농어촌정비법 시행령 일부개정령안.hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10672424/H5B4NZPQSHBXG8N1FI7X",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87148"
-    },
-    {
       "noticeKey": "notice:88854:날짜미상",
       "sequence": "88854",
       "title": "농어촌도로 정비법 시행령 일부개정령안 입법예고",
@@ -15953,40 +15817,6 @@
       "fileName": "(법령안) 농수산물의 원산지 표시 등에 관한 법률 시행규칙 일부개정령(안).pdf",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/10915688/JQ6GK2ED4U1EMZU8KN80",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87710"
-    },
-    {
-      "noticeKey": "notice:87082:날짜미상",
-      "sequence": "87082",
-      "title": "농수산물 유통 및 가격안정에 관한 법률 시행령 일부개정령안 입법예고",
-      "lawClass": "대통령령",
-      "ministry": "농림축산식품부",
-      "noticeNo": "2026-344",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "0",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 농수산물 유통 및 가격안정에 관한 법률 시행령 일부개정령(안).pdf",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10842646/Z3K9300NKNH73BPLKLY1",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87082"
-    },
-    {
-      "noticeKey": "notice:87084:날짜미상",
-      "sequence": "87084",
-      "title": "농수산물 유통 및 가격안정에 관한 법률 시행령 일부개정령안 입법예고",
-      "lawClass": "대통령령",
-      "ministry": "해양수산부",
-      "noticeNo": "2026-1064",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "0",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 농수산물 유통 및 가격안정에 관한 법률 시행령 일부개정령(안).hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10843098/0L4WE4ZVLQYEBSBMWQMI",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87084"
     },
     {
       "noticeKey": "notice:88450:날짜미상",
@@ -16873,23 +16703,6 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87162"
     },
     {
-      "noticeKey": "notice:88512:날짜미상",
-      "sequence": "88512",
-      "title": "국토교통부와 그 소속기관 직제 시행규칙 일부개정령안 입법예고",
-      "lawClass": "부령",
-      "ministry": "국토교통부",
-      "noticeNo": "2026-1171",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "2000000331278",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 국토교통부와 그 소속기관 직제 시행규칙 일부개정령(안).hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/11057112/AN2ILEI78BPZN4L7Y80J",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88512"
-    },
-    {
       "noticeKey": "notice:88106:날짜미상",
       "sequence": "88106",
       "title": "국토교통부와 그 소속기관 직제 시행규칙 일부개정령안 입법예고",
@@ -16905,6 +16718,23 @@
       "fileName": "(법령안) 국토교통부와 그 소속기관 직제 시행규칙 일부개정령(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/10987500/YXF9JQKNPS189XYGRVG7",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88106"
+    },
+    {
+      "noticeKey": "notice:88512:날짜미상",
+      "sequence": "88512",
+      "title": "국토교통부와 그 소속기관 직제 시행규칙 일부개정령안 입법예고",
+      "lawClass": "부령",
+      "ministry": "국토교통부",
+      "noticeNo": "2026-1171",
+      "announcedDate": "",
+      "startDate": "",
+      "endDate": "",
+      "status": "진행 중",
+      "mappingLbicId": "2000000331278",
+      "announceType": "TYPE5",
+      "fileName": "(법령안) 국토교통부와 그 소속기관 직제 시행규칙 일부개정령(안).hwpx",
+      "fileUrl": "http://www.lawmaking.go.kr/file/download/11057112/AN2ILEI78BPZN4L7Y80J",
+      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88512"
     },
     {
       "noticeKey": "notice:89306:날짜미상",
@@ -19440,23 +19270,6 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88494"
     },
     {
-      "noticeKey": "notice:87142:날짜미상",
-      "sequence": "87142",
-      "title": "공간정보의 구축 및 관리 등에 관한 법률 시행규칙 일부개정령안 입법예고",
-      "lawClass": "부령",
-      "ministry": "국토교통부",
-      "noticeNo": "2026-802",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "0",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 공간정보의 구축 및 관리 등에 관한 법률 시행규칙 일부개정령(안).hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10842678/B35PUFS004UDW43DN26W",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87142"
-    },
-    {
       "noticeKey": "notice:87538:날짜미상",
       "sequence": "87538",
       "title": "고용보험법 시행령 일부개정령안 입법예고",
@@ -19848,6 +19661,23 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89698"
     },
     {
+      "noticeKey": "notice:87576:날짜미상",
+      "sequence": "87576",
+      "title": "경찰청과 그 소속기관 직제 시행규칙 일부개정령안 입법예고",
+      "lawClass": "부령",
+      "ministry": "경찰청",
+      "noticeNo": "2026-22",
+      "announcedDate": "",
+      "startDate": "",
+      "endDate": "",
+      "status": "진행 중",
+      "mappingLbicId": "0",
+      "announceType": "TYPE5",
+      "fileName": "(법령안) 경찰청과 그 소속기관 직제 시행규칙 일부개정령(안).hwpx",
+      "fileUrl": "http://www.lawmaking.go.kr/file/download/10906752/WJYIYUGW73QHHLOM3F6M",
+      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87576"
+    },
+    {
       "noticeKey": "notice:87158:날짜미상",
       "sequence": "87158",
       "title": "경찰청과 그 소속기관 직제 시행규칙 일부개정령안 입법예고",
@@ -19880,23 +19710,6 @@
       "fileName": "(법령안) 경찰청과 그 소속기관 직제 시행규칙 일부개정령(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/10978472/PCJQBAVAM9SGCKBWZFH4",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88050"
-    },
-    {
-      "noticeKey": "notice:87576:날짜미상",
-      "sequence": "87576",
-      "title": "경찰청과 그 소속기관 직제 시행규칙 일부개정령안 입법예고",
-      "lawClass": "부령",
-      "ministry": "경찰청",
-      "noticeNo": "2026-22",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "0",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 경찰청과 그 소속기관 직제 시행규칙 일부개정령(안).hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10906752/WJYIYUGW73QHHLOM3F6M",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87576"
     },
     {
       "noticeKey": "notice:88490:날짜미상",
