@@ -1,7 +1,7 @@
 {
   "status": "ready",
   "source": "국민참여입법센터 공식 API",
-  "generatedAt": "2026-12-18T05:26:49.890704+00:00",
+  "generatedAt": "2026-12-18T12:49:38.576422+00:00",
   "range": {
     "from": "2026-06-18",
     "to": "2027-06-18"
@@ -240,7 +240,7 @@
       "startDate": "2026-12-17",
       "endDate": "",
       "status": "진행 중",
-      "mappingLbicId": "0",
+      "mappingLbicId": "2000000333808",
       "announceType": "TYPE5",
       "fileName": "(법령안) 민간임대주택에 관한 특별법 시행령 일부개정령(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/11330810/TE1J1LM5ELRNR6DWTABR",
@@ -257,7 +257,7 @@
       "startDate": "2026-12-17",
       "endDate": "",
       "status": "진행 중",
-      "mappingLbicId": "0",
+      "mappingLbicId": "2000000333846",
       "announceType": "TYPE5",
       "fileName": "(법령안) 민간임대주택에 관한 특별법 시행규칙 일부개정령(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/11330826/XQB4HFHOFY36POQTEGNR",
@@ -342,7 +342,7 @@
       "startDate": "2026-12-17",
       "endDate": "",
       "status": "진행 중",
-      "mappingLbicId": "0",
+      "mappingLbicId": "2000000334036",
       "announceType": "TYPE5",
       "fileName": "(법령안) 공공주택 특별법 시행규칙 일부개정령(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/11328226/65H4LGEXT2HQ0U2T6HOW",
