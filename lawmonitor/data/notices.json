@@ -1,7 +1,7 @@
 {
   "status": "ready",
   "source": "국민참여입법센터 공식 API",
-  "generatedAt": "2026-12-18T12:49:38.576422+00:00",
+  "generatedAt": "2026-12-18T22:01:47.345937+00:00",
   "range": {
     "from": "2026-06-18",
     "to": "2027-06-18"
@@ -1369,6 +1369,40 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89934"
     },
     {
+      "noticeKey": "notice:89870:2026-12-11",
+      "sequence": "89870",
+      "title": "금융위원회와 그 소속기관 직제 시행규칙 일부개정령안 입법예고",
+      "lawClass": "총리령",
+      "ministry": "금융위원회",
+      "noticeNo": "2026-780",
+      "announcedDate": "2026-12-11",
+      "startDate": "2026-12-11",
+      "endDate": "2026-12-18",
+      "status": "진행 중",
+      "mappingLbicId": "0",
+      "announceType": "TYPE5",
+      "fileName": "(법령안) 금융위원회와 그 소속기관 직제 시행규칙 일부개정령(안).hwpx",
+      "fileUrl": "http://www.lawmaking.go.kr/file/download/11304604/16M1ECFGMQYJBATFQRDB",
+      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89870"
+    },
+    {
+      "noticeKey": "notice:89916:2026-12-11",
+      "sequence": "89916",
+      "title": "국립의 각급 학교에 두는 공무원의 정원에 관한 규정 시행규칙 일부개정령안 입법예고",
+      "lawClass": "부령",
+      "ministry": "교육부",
+      "noticeNo": "2026-447",
+      "announcedDate": "2026-12-11",
+      "startDate": "2026-12-11",
+      "endDate": "2026-12-18",
+      "status": "진행 중",
+      "mappingLbicId": "2000000332366",
+      "announceType": "TYPE5",
+      "fileName": "(법령안) 국립의 각급 학교에 두는 공무원의 정원에 관한 규정 시행규칙 일부개정령(안).hwpx",
+      "fileUrl": "http://www.lawmaking.go.kr/file/download/11303602/VL8YC03FENI81JI1SYB3",
+      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89916"
+    },
+    {
       "noticeKey": "notice:89914:2026-12-11",
       "sequence": "89914",
       "title": "[진행]초ㆍ중등교육법 시행령 일부개정령안 입법예고",
@@ -1505,23 +1539,6 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89924"
     },
     {
-      "noticeKey": "notice:89870:2026-12-11",
-      "sequence": "89870",
-      "title": "[진행]금융위원회와 그 소속기관 직제 시행규칙 일부개정령안 입법예고",
-      "lawClass": "총리령",
-      "ministry": "금융위원회",
-      "noticeNo": "2026-780",
-      "announcedDate": "2026-12-11",
-      "startDate": "2026-12-11",
-      "endDate": "2026-12-18",
-      "status": "진행 중",
-      "mappingLbicId": "0",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 금융위원회와 그 소속기관 직제 시행규칙 일부개정령(안).hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/11304604/16M1ECFGMQYJBATFQRDB",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89870"
-    },
-    {
       "noticeKey": "notice:89868:2026-12-11",
       "sequence": "89868",
       "title": "[진행]국민연금법 시행규칙 일부개정령안 입법예고",
@@ -1537,23 +1554,6 @@
       "fileName": "(법령안) 국민연금법 시행규칙 일부개정령(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/11306852/E7JZ90UOJHCAULVTOT63",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89868"
-    },
-    {
-      "noticeKey": "notice:89916:2026-12-11",
-      "sequence": "89916",
-      "title": "[진행]국립의 각급 학교에 두는 공무원의 정원에 관한 규정 시행규칙 일부개정령안 입법예고",
-      "lawClass": "부령",
-      "ministry": "교육부",
-      "noticeNo": "2026-447",
-      "announcedDate": "2026-12-11",
-      "startDate": "2026-12-11",
-      "endDate": "2026-12-18",
-      "status": "진행 중",
-      "mappingLbicId": "2000000332366",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 국립의 각급 학교에 두는 공무원의 정원에 관한 규정 시행규칙 일부개정령(안).hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/11303602/VL8YC03FENI81JI1SYB3",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89916"
     },
     {
       "noticeKey": "notice:89922:2026-12-11",
@@ -2491,6 +2491,23 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89642"
     },
     {
+      "noticeKey": "notice:89634:2026-11-25",
+      "sequence": "89634",
+      "title": "대외무역법 시행령 일부개정령안 입법예고",
+      "lawClass": "대통령령",
+      "ministry": "산업통상부",
+      "noticeNo": "2026-712",
+      "announcedDate": "2026-11-25",
+      "startDate": "2026-11-25",
+      "endDate": "2026-12-18",
+      "status": "진행 중",
+      "mappingLbicId": "2000000332728",
+      "announceType": "TYPE5",
+      "fileName": "(법령안) 대외무역법 시행령 일부개정령(안).hwpx",
+      "fileUrl": "http://www.lawmaking.go.kr/file/download/11251672/V1O6A2958V61784PVS5O",
+      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89634"
+    },
+    {
       "noticeKey": "notice:89610:2026-11-25",
       "sequence": "89610",
       "title": "농촌진흥청과 그 소속기관 직제 시행규칙 일부개정령안 입법예고",
@@ -2625,23 +2642,6 @@
       "fileName": "(법령안) 보험업법 시행령 일부개정령안입법예고(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/11253532/C4IHRWFSVUTFUNI62VYR",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89608"
-    },
-    {
-      "noticeKey": "notice:89634:2026-11-25",
-      "sequence": "89634",
-      "title": "[진행]대외무역법 시행령 일부개정령안 입법예고",
-      "lawClass": "대통령령",
-      "ministry": "산업통상부",
-      "noticeNo": "2026-712",
-      "announcedDate": "2026-11-25",
-      "startDate": "2026-11-25",
-      "endDate": "2026-12-18",
-      "status": "진행 중",
-      "mappingLbicId": "2000000332728",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 대외무역법 시행령 일부개정령(안).hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/11251672/V1O6A2958V61784PVS5O",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89634"
     },
     {
       "noticeKey": "notice:89590:2026-11-24",
@@ -3001,6 +3001,23 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89534"
     },
     {
+      "noticeKey": "notice:89536:2026-11-20",
+      "sequence": "89536",
+      "title": "법 체계 정합성 제고를 위한 기술보증기금법 시행규칙 등 20개 법령의 일부개정에 관한 부령안 입법예고",
+      "lawClass": "부령",
+      "ministry": "법제처",
+      "noticeNo": "2026-183",
+      "announcedDate": "2026-11-20",
+      "startDate": "2026-11-20",
+      "endDate": "2026-12-18",
+      "status": "진행 중",
+      "mappingLbicId": "0",
+      "announceType": "TYPE5",
+      "fileName": "(법령안) 법 체계 정합성 제고를 위한 기술보증기금법 시행규칙 등 20개 법령의 일부개정에 관한 부령(안).hwpx",
+      "fileUrl": "http://www.lawmaking.go.kr/file/download/11241586/7HJ9P12216R15WLLA0WE",
+      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89536"
+    },
+    {
       "noticeKey": "notice:89540:2026-11-20",
       "sequence": "89540",
       "title": "법 체계 정합성 제고를 위한 과학기술정보통신부 소관 4개 법률의 일부개정에 관한 법률안 입법예고",
@@ -3101,23 +3118,6 @@
       "fileName": "(법령안) 인공지능 데이터센터 산업 진흥에 관한 특별법 시행령 제정(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/11240234/GPKCSIBDPJT7RE0NCVFG",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89548"
-    },
-    {
-      "noticeKey": "notice:89536:2026-11-20",
-      "sequence": "89536",
-      "title": "[진행]법 체계 정합성 제고를 위한 기술보증기금법 시행규칙 등 20개 법령의 일부개정에 관한 부령안 입법예고",
-      "lawClass": "부령",
-      "ministry": "법제처",
-      "noticeNo": "2026-183",
-      "announcedDate": "2026-11-20",
-      "startDate": "2026-11-20",
-      "endDate": "2026-12-18",
-      "status": "진행 중",
-      "mappingLbicId": "0",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 법 체계 정합성 제고를 위한 기술보증기금법 시행규칙 등 20개 법령의 일부개정에 관한 부령(안).hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/11241586/7HJ9P12216R15WLLA0WE",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89536"
     },
     {
       "noticeKey": "notice:89564:2026-11-20",
@@ -8373,6 +8373,23 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88702"
     },
     {
+      "noticeKey": "notice:89384:날짜미상",
+      "sequence": "89384",
+      "title": "택시운송사업의 발전에 관한 법률 시행령 일부개정령안 입법예고",
+      "lawClass": "대통령령",
+      "ministry": "국토교통부",
+      "noticeNo": "2026-1405",
+      "announcedDate": "",
+      "startDate": "",
+      "endDate": "2026-12-18",
+      "status": "진행 중",
+      "mappingLbicId": "0",
+      "announceType": "TYPE5",
+      "fileName": "(법령안) 택시운송사업의 발전에 관한 법률 시행령 일부개정령(안).hwpx",
+      "fileUrl": "http://www.lawmaking.go.kr/file/download/11207710/KK3YCCZEZZLLXVPTL33P",
+      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89384"
+    },
+    {
       "noticeKey": "notice:88210:날짜미상",
       "sequence": "88210",
       "title": "태국산 이음매 없는 동관에 대한 덤핑방지관세 부과에 관한 규칙 제정안 입법예고",
@@ -12827,6 +12844,23 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88672"
     },
     {
+      "noticeKey": "notice:89386:날짜미상",
+      "sequence": "89386",
+      "title": "여객자동차 운수사업법 시행령 일부개정령안 입법예고",
+      "lawClass": "대통령령",
+      "ministry": "국토교통부",
+      "noticeNo": "2026-1400",
+      "announcedDate": "",
+      "startDate": "",
+      "endDate": "2026-12-18",
+      "status": "진행 중",
+      "mappingLbicId": "0",
+      "announceType": "TYPE5",
+      "fileName": "(법령안) 여객자동차 운수사업법 시행령 일부개정령(안).hwpx",
+      "fileUrl": "http://www.lawmaking.go.kr/file/download/11209002/PEX9HF83VE9EYY9FSZ73",
+      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89386"
+    },
+    {
       "noticeKey": "notice:89310:날짜미상",
       "sequence": "89310",
       "title": "여객자동차 운수사업법 시행규칙 일부개정법률안 입법예고",
@@ -12842,6 +12876,23 @@
       "fileName": "(법령안) 여객자동차 운수사업법 시행규칙 일부개정법률(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/11202370/GCTVG2G5ND10T5V3CLBP",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89310"
+    },
+    {
+      "noticeKey": "notice:89394:날짜미상",
+      "sequence": "89394",
+      "title": "여객자동차 운수사업법 시행규칙 일부개정령안 입법예고",
+      "lawClass": "부령",
+      "ministry": "국토교통부",
+      "noticeNo": "2026-1399",
+      "announcedDate": "",
+      "startDate": "",
+      "endDate": "2026-12-18",
+      "status": "진행 중",
+      "mappingLbicId": "0",
+      "announceType": "TYPE5",
+      "fileName": "(법령안) 여객자동차 운수사업법 시행규칙 일부개정령(안).hwpx",
+      "fileUrl": "http://www.lawmaking.go.kr/file/download/11209020/46N8PSOCWCVBACEMOMY7",
+      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89394"
     },
     {
       "noticeKey": "notice:87740:날짜미상",
@@ -22602,23 +22653,6 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89750"
     },
     {
-      "noticeKey": "notice:89384:날짜미상",
-      "sequence": "89384",
-      "title": "[진행]택시운송사업의 발전에 관한 법률 시행령 일부개정령안 입법예고",
-      "lawClass": "대통령령",
-      "ministry": "국토교통부",
-      "noticeNo": "2026-1405",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "2026-12-18",
-      "status": "진행 중",
-      "mappingLbicId": "0",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 택시운송사업의 발전에 관한 법률 시행령 일부개정령(안).hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/11207710/KK3YCCZEZZLLXVPTL33P",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89384"
-    },
-    {
       "noticeKey": "notice:89772:날짜미상",
       "sequence": "89772",
       "title": "[진행]참전유공자 예우 및 단체설립에 관한 법률 시행령 일부개정령안 입법예고",
@@ -22855,40 +22889,6 @@
       "fileName": "(법령안) 연안사고 예방에 관한 법률 시행규칙 일부개정령(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/11292830/5GLVHMUBXJ3QAK579C1R",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89810"
-    },
-    {
-      "noticeKey": "notice:89386:날짜미상",
-      "sequence": "89386",
-      "title": "[진행]여객자동차 운수사업법 시행령 일부개정령안 입법예고",
-      "lawClass": "대통령령",
-      "ministry": "국토교통부",
-      "noticeNo": "2026-1400",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "2026-12-18",
-      "status": "진행 중",
-      "mappingLbicId": "0",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 여객자동차 운수사업법 시행령 일부개정령(안).hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/11209002/PEX9HF83VE9EYY9FSZ73",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89386"
-    },
-    {
-      "noticeKey": "notice:89394:날짜미상",
-      "sequence": "89394",
-      "title": "[진행]여객자동차 운수사업법 시행규칙 일부개정령안 입법예고",
-      "lawClass": "부령",
-      "ministry": "국토교통부",
-      "noticeNo": "2026-1399",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "2026-12-18",
-      "status": "진행 중",
-      "mappingLbicId": "0",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 여객자동차 운수사업법 시행규칙 일부개정령(안).hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/11209020/46N8PSOCWCVBACEMOMY7",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89394"
     },
     {
       "noticeKey": "notice:89400:날짜미상",
