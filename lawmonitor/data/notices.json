@@ -1,12 +1,12 @@
 {
   "status": "ready",
   "source": "국민참여입법센터 공식 API",
-  "generatedAt": "2026-12-24T13:56:40.677089+00:00",
+  "generatedAt": "2026-12-24T22:57:57.066043+00:00",
   "range": {
     "from": "2026-06-24",
     "to": "2027-06-24"
   },
-  "requestCount": 33,
+  "requestCount": 34,
   "records": [
     {
       "noticeKey": "notice:90156:2026-12-24",
@@ -196,6 +196,23 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/90138"
     },
     {
+      "noticeKey": "notice:90128:2026-12-23",
+      "sequence": "90128",
+      "title": "개별소비세법 시행령 일부개정령안 입법예고",
+      "lawClass": "대통령령",
+      "ministry": "재정경제부",
+      "noticeNo": "2026-301",
+      "announcedDate": "2026-12-23",
+      "startDate": "2026-12-23",
+      "endDate": "2026-12-24",
+      "status": "진행 중",
+      "mappingLbicId": "0",
+      "announceType": "TYPE5",
+      "fileName": "(법령안) 개별소비세법 시행령 일부개정령(안).hwpx",
+      "fileUrl": "http://www.lawmaking.go.kr/file/download/11348972/DTY5OJWMLDL3ITWD98VZ",
+      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/90128"
+    },
+    {
       "noticeKey": "notice:90064:2026-12-23",
       "sequence": "90064",
       "title": "[진행]특수임무유공자 예우 및 단체설립에 관한 법률 시행령 일부개정령안 입법예고",
@@ -296,23 +313,6 @@
       "fileName": "(법령안) 건강기능식품에 관한 법률 일부개정법률(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/11348518/SXPFDD957KMVPFA643KA",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/90126"
-    },
-    {
-      "noticeKey": "notice:90128:2026-12-23",
-      "sequence": "90128",
-      "title": "[진행]개별소비세법 시행령 일부개정령안 입법예고",
-      "lawClass": "대통령령",
-      "ministry": "재정경제부",
-      "noticeNo": "2026-301",
-      "announcedDate": "2026-12-23",
-      "startDate": "2026-12-23",
-      "endDate": "2026-12-24",
-      "status": "진행 중",
-      "mappingLbicId": "0",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 개별소비세법 시행령 일부개정령(안).hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/11348972/DTY5OJWMLDL3ITWD98VZ",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/90128"
     },
     {
       "noticeKey": "notice:90072:2026-12-23",
@@ -759,7 +759,7 @@
     {
       "noticeKey": "notice:90092:2026-12-17",
       "sequence": "90092",
-      "title": "[진행]해양수산부와 그 소속기관 직제 시행규칙 일부개정령안 입법예고",
+      "title": "해양수산부와 그 소속기관 직제 시행규칙 일부개정령안 입법예고",
       "lawClass": "부령",
       "ministry": "해양수산부",
       "noticeNo": "2026-1588",
@@ -772,6 +772,74 @@
       "fileName": "(법령안) 해양수산부와 그 소속기관 직제 시행규칙 일부개정령(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/11324126/73HFT689ZMHLNNGE5RT5",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/90092"
+    },
+    {
+      "noticeKey": "notice:90082:2026-12-17",
+      "sequence": "90082",
+      "title": "외교부와 그 소속기관 직제 시행규칙 일부개정령안 입법예고",
+      "lawClass": "부령",
+      "ministry": "외교부",
+      "noticeNo": "2026-196",
+      "announcedDate": "2026-12-17",
+      "startDate": "2026-12-17",
+      "endDate": "2026-12-24",
+      "status": "진행 중",
+      "mappingLbicId": "2000000333994",
+      "announceType": "TYPE5",
+      "fileName": "(법령안) 외교부와 그 소속기관 직제 시행규칙 일부개정령(안).hwpx",
+      "fileUrl": "http://www.lawmaking.go.kr/file/download/11324908/615DVFH3WF0TZ3WHBGJX",
+      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/90082"
+    },
+    {
+      "noticeKey": "notice:90078:2026-12-17",
+      "sequence": "90078",
+      "title": "산림청과 그 소속기관 직제 시행규칙 일부개정령안 입법예고",
+      "lawClass": "부령",
+      "ministry": "산림청",
+      "noticeNo": "2026-464",
+      "announcedDate": "2026-12-17",
+      "startDate": "2026-12-17",
+      "endDate": "2026-12-24",
+      "status": "진행 중",
+      "mappingLbicId": "2000000333820",
+      "announceType": "TYPE5",
+      "fileName": "(법령안) 산림청과 그 소속기관 직제 시행규칙 일부개정령(안).hwpx",
+      "fileUrl": "http://www.lawmaking.go.kr/file/download/11327722/CKSRSI6I5KC733Z79CN3",
+      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/90078"
+    },
+    {
+      "noticeKey": "notice:90080:2026-12-17",
+      "sequence": "90080",
+      "title": "공정거래위원회와 그 소속기관 직제 시행규칙 일부개정령안 입법예고",
+      "lawClass": "총리령",
+      "ministry": "공정거래위원회",
+      "noticeNo": "2026-266",
+      "announcedDate": "2026-12-17",
+      "startDate": "2026-12-17",
+      "endDate": "2026-12-24",
+      "status": "진행 중",
+      "mappingLbicId": "2000000333722",
+      "announceType": "TYPE5",
+      "fileName": "(법령안) 공정거래위원회와 그 소속기관 직제 시행규칙 일부개정령(안).hwpx",
+      "fileUrl": "http://www.lawmaking.go.kr/file/download/11328164/I2QGN9DA8OOFQNSLK1JB",
+      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/90080"
+    },
+    {
+      "noticeKey": "notice:89992:2026-12-17",
+      "sequence": "89992",
+      "title": "고용노동부와 그 소속기관 직제 시행규칙 일부개정령안 입법예고",
+      "lawClass": "부령",
+      "ministry": "고용노동부",
+      "noticeNo": "2026-571",
+      "announcedDate": "2026-12-17",
+      "startDate": "2026-12-17",
+      "endDate": "2026-12-24",
+      "status": "진행 중",
+      "mappingLbicId": "2000000333310",
+      "announceType": "TYPE5",
+      "fileName": "(법령안) 고용노동부와 그 소속기관 직제 시행규칙 일부개정령(안).hwpx",
+      "fileUrl": "http://www.lawmaking.go.kr/file/download/11324074/Q2FXJRZPMCRFLIH9PQ6O",
+      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89992"
     },
     {
       "noticeKey": "notice:90098:2026-12-17",
@@ -789,23 +857,6 @@
       "fileName": "(법령안) 인감증명법 시행령 일부개정령(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/11331072/S4N5F8IQQJVLBV0BKJHW",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/90098"
-    },
-    {
-      "noticeKey": "notice:90082:2026-12-17",
-      "sequence": "90082",
-      "title": "[진행]외교부와 그 소속기관 직제 시행규칙 일부개정령안 입법예고",
-      "lawClass": "부령",
-      "ministry": "외교부",
-      "noticeNo": "2026-196",
-      "announcedDate": "2026-12-17",
-      "startDate": "2026-12-17",
-      "endDate": "2026-12-24",
-      "status": "진행 중",
-      "mappingLbicId": "2000000333994",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 외교부와 그 소속기관 직제 시행규칙 일부개정령(안).hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/11324908/615DVFH3WF0TZ3WHBGJX",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/90082"
     },
     {
       "noticeKey": "notice:90096:2026-12-17",
@@ -840,23 +891,6 @@
       "fileName": "(법령안) 수산기자재산업 육성 및 스마트화 촉진에 관한 법률 시행규칙 제정(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/11326926/H7NDLVTJXDM5H915MOVG",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/90094"
-    },
-    {
-      "noticeKey": "notice:90078:2026-12-17",
-      "sequence": "90078",
-      "title": "[진행]산림청과 그 소속기관 직제 시행규칙 일부개정령안 입법예고",
-      "lawClass": "부령",
-      "ministry": "산림청",
-      "noticeNo": "2026-464",
-      "announcedDate": "2026-12-17",
-      "startDate": "2026-12-17",
-      "endDate": "2026-12-24",
-      "status": "진행 중",
-      "mappingLbicId": "2000000333820",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 산림청과 그 소속기관 직제 시행규칙 일부개정령(안).hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/11327722/CKSRSI6I5KC733Z79CN3",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/90078"
     },
     {
       "noticeKey": "notice:90086:2026-12-17",
@@ -944,23 +978,6 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/90090"
     },
     {
-      "noticeKey": "notice:90080:2026-12-17",
-      "sequence": "90080",
-      "title": "[진행]공정거래위원회와 그 소속기관 직제 시행규칙 일부개정령안 입법예고",
-      "lawClass": "총리령",
-      "ministry": "공정거래위원회",
-      "noticeNo": "2026-266",
-      "announcedDate": "2026-12-17",
-      "startDate": "2026-12-17",
-      "endDate": "2026-12-24",
-      "status": "진행 중",
-      "mappingLbicId": "2000000333722",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 공정거래위원회와 그 소속기관 직제 시행규칙 일부개정령(안).hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/11328164/I2QGN9DA8OOFQNSLK1JB",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/90080"
-    },
-    {
       "noticeKey": "notice:90088:2026-12-17",
       "sequence": "90088",
       "title": "[진행]공공주택 특별법 시행규칙 일부개정령안 입법예고",
@@ -976,23 +993,6 @@
       "fileName": "(법령안) 공공주택 특별법 시행규칙 일부개정령(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/11328226/65H4LGEXT2HQ0U2T6HOW",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/90088"
-    },
-    {
-      "noticeKey": "notice:89992:2026-12-17",
-      "sequence": "89992",
-      "title": "[진행]고용노동부와 그 소속기관 직제 시행규칙 일부개정령안 입법예고",
-      "lawClass": "부령",
-      "ministry": "고용노동부",
-      "noticeNo": "2026-571",
-      "announcedDate": "2026-12-17",
-      "startDate": "2026-12-17",
-      "endDate": "2026-12-24",
-      "status": "진행 중",
-      "mappingLbicId": "2000000333310",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 고용노동부와 그 소속기관 직제 시행규칙 일부개정령(안).hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/11324074/Q2FXJRZPMCRFLIH9PQ6O",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89992"
     },
     {
       "noticeKey": "notice:89990:2026-12-17",
@@ -2695,6 +2695,23 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89622"
     },
     {
+      "noticeKey": "notice:89620:2026-11-27",
+      "sequence": "89620",
+      "title": "국민건강보험법 시행규칙 일부개정령안 입법예고",
+      "lawClass": "부령",
+      "ministry": "보건복지부",
+      "noticeNo": "2026-916",
+      "announcedDate": "2026-11-27",
+      "startDate": "2026-11-27",
+      "endDate": "2026-12-24",
+      "status": "진행 중",
+      "mappingLbicId": "2000000332382",
+      "announceType": "TYPE5",
+      "fileName": "(법령안) 국민건강보험법 시행규칙 일부개정령(안).hwpx",
+      "fileUrl": "http://www.lawmaking.go.kr/file/download/11260958/2DUUZO9HKPEAQYP2YU7T",
+      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89620"
+    },
+    {
       "noticeKey": "notice:89676:2026-11-27",
       "sequence": "89676",
       "title": "[진행]항로표지법 시행령 일부개정령안 입법예고",
@@ -2812,23 +2829,6 @@
       "fileName": "(법령안) 수입식품안전관리 특별법 시행규칙 일부개정령(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/11262006/NOXMR0Z3ZJ26DD3GDTR3",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89626"
-    },
-    {
-      "noticeKey": "notice:89620:2026-11-27",
-      "sequence": "89620",
-      "title": "[진행]국민건강보험법 시행규칙 일부개정령안 입법예고",
-      "lawClass": "부령",
-      "ministry": "보건복지부",
-      "noticeNo": "2026-916",
-      "announcedDate": "2026-11-27",
-      "startDate": "2026-11-27",
-      "endDate": "2026-12-24",
-      "status": "진행 중",
-      "mappingLbicId": "2000000332382",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 국민건강보험법 시행규칙 일부개정령(안).hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/11260958/2DUUZO9HKPEAQYP2YU7T",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89620"
     },
     {
       "noticeKey": "notice:89674:2026-11-27",
