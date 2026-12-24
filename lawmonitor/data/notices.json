@@ -1,7 +1,7 @@
 {
   "status": "ready",
   "source": "국민참여입법센터 공식 API",
-  "generatedAt": "2026-12-24T06:10:14.270608+00:00",
+  "generatedAt": "2026-12-24T13:56:40.677089+00:00",
   "range": {
     "from": "2026-06-24",
     "to": "2027-06-24"
@@ -376,7 +376,7 @@
       "startDate": "2026-12-22",
       "endDate": "2026-12-23",
       "status": "종료",
-      "mappingLbicId": "0",
+      "mappingLbicId": "2000000333848",
       "announceType": "TYPE5",
       "fileName": "(법령안) 공무원수당 등에 관한 규정 일부개정령(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/11341680/5ALJXCYX8Y4BT3RAIM6A",
@@ -15846,7 +15846,7 @@
       "startDate": "",
       "endDate": "2026-12-17",
       "status": "종료",
-      "mappingLbicId": "0",
+      "mappingLbicId": "2000000332870",
       "announceType": "TYPE5",
       "fileName": "(법령안) 보훈보상대상자 지원에 관한 법률 시행령 일부개정령(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/11206764/A0FNB3LUW30AFUQI3790",
@@ -20266,7 +20266,7 @@
       "startDate": "",
       "endDate": "2026-12-17",
       "status": "종료",
-      "mappingLbicId": "0",
+      "mappingLbicId": "2000000332720",
       "announceType": "TYPE5",
       "fileName": "(법령안) 국가유공자 등 예우 및 지원에 관한 법률 시행령 일부개정령(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/11206794/TYAT9SLJT4ITJBGBAZ3Q",
