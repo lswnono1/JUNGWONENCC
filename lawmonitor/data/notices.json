@@ -1,7 +1,7 @@
 {
   "status": "ready",
   "source": "국민참여입법센터 공식 API",
-  "generatedAt": "2026-12-31T06:25:59.934340+00:00",
+  "generatedAt": "2026-12-31T19:53:03.539910+00:00",
   "range": {
     "from": "2026-06-30",
     "to": "2027-06-30"
@@ -21,8 +21,8 @@
       "status": "진행 중",
       "mappingLbicId": "0",
       "announceType": "TYPE5",
-      "fileName": "",
-      "fileUrl": "https://www.lawmaking.go.kr",
+      "fileName": "(법령안) 학교용지 복합개발 지원을 위한 특별법 시행령 일부개정령(안).pdf",
+      "fileUrl": "http://www.lawmaking.go.kr/file/download/11383392/JT5L80AZJFJ66QID24FM",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/90192"
     },
     {
@@ -38,8 +38,8 @@
       "status": "진행 중",
       "mappingLbicId": "0",
       "announceType": "TYPE5",
-      "fileName": "",
-      "fileUrl": "https://www.lawmaking.go.kr",
+      "fileName": "(법령안) 학교용지 복합개발 지원을 위한 특별법 시행규칙 일부개정령(안).hwpx",
+      "fileUrl": "http://www.lawmaking.go.kr/file/download/11383450/RZ9DM728823VAAVKL5MZ",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/90190"
     },
     {
@@ -344,8 +344,8 @@
       "status": "진행 중",
       "mappingLbicId": "0",
       "announceType": "TYPE5",
-      "fileName": "",
-      "fileUrl": "https://www.lawmaking.go.kr",
+      "fileName": "(법령안) 건축사법 시행령 일부개정령(안).hwpx",
+      "fileUrl": "http://www.lawmaking.go.kr/file/download/11383180/OG9SF6OKMIUFF9ZR9909",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/90236"
     },
     {
@@ -361,8 +361,8 @@
       "status": "진행 중",
       "mappingLbicId": "0",
       "announceType": "TYPE5",
-      "fileName": "",
-      "fileUrl": "https://www.lawmaking.go.kr",
+      "fileName": "(법령안) 건축사법 시행규칙 일부개정령(안).hwpx",
+      "fileUrl": "http://www.lawmaking.go.kr/file/download/11383308/4S1W8GWO2MRPIZUWEPCW",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/90184"
     },
     {
@@ -4429,6 +4429,40 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89534"
     },
     {
+      "noticeKey": "notice:89544:2026-11-20",
+      "sequence": "89544",
+      "title": "주택법 시행령 일부개정령안 입법예고",
+      "lawClass": "대통령령",
+      "ministry": "국토교통부",
+      "noticeNo": "2026-1478",
+      "announcedDate": "2026-11-20",
+      "startDate": "2026-11-20",
+      "endDate": "2026-12-31",
+      "status": "진행 중",
+      "mappingLbicId": "2000000332896",
+      "announceType": "TYPE5",
+      "fileName": "(법령안) 주택법 시행령 일부개정령(안).hwpx",
+      "fileUrl": "http://www.lawmaking.go.kr/file/download/11240272/P13WGLZY068EZDFXWGHI",
+      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89544"
+    },
+    {
+      "noticeKey": "notice:89542:2026-11-20",
+      "sequence": "89542",
+      "title": "주택법 시행규칙 일부개정령안 입법예고",
+      "lawClass": "부령",
+      "ministry": "국토교통부",
+      "noticeNo": "2026-1479",
+      "announcedDate": "2026-11-20",
+      "startDate": "2026-11-20",
+      "endDate": "2026-12-31",
+      "status": "진행 중",
+      "mappingLbicId": "0",
+      "announceType": "TYPE5",
+      "fileName": "(법령안) 주택법 시행규칙 일부개정령(안).pdf",
+      "fileUrl": "http://www.lawmaking.go.kr/file/download/11240310/4155PP9T7GL4I8S8FWP6",
+      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89542"
+    },
+    {
       "noticeKey": "notice:89546:2026-11-20",
       "sequence": "89546",
       "title": "인공지능 데이터센터 산업 진흥에 관한 특별법시행규칙 제정안 입법예고",
@@ -4546,40 +4580,6 @@
       "fileName": "(법령안) 공무원 징계령 시행규칙 일부개정령(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/11240028/YEK2PMT00UEP6B5K8SX7",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89532"
-    },
-    {
-      "noticeKey": "notice:89544:2026-11-20",
-      "sequence": "89544",
-      "title": "[진행]주택법 시행령 일부개정령안 입법예고",
-      "lawClass": "대통령령",
-      "ministry": "국토교통부",
-      "noticeNo": "2026-1478",
-      "announcedDate": "2026-11-20",
-      "startDate": "2026-11-20",
-      "endDate": "2026-12-31",
-      "status": "진행 중",
-      "mappingLbicId": "2000000332896",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 주택법 시행령 일부개정령(안).hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/11240272/P13WGLZY068EZDFXWGHI",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89544"
-    },
-    {
-      "noticeKey": "notice:89542:2026-11-20",
-      "sequence": "89542",
-      "title": "[진행]주택법 시행규칙 일부개정령안 입법예고",
-      "lawClass": "부령",
-      "ministry": "국토교통부",
-      "noticeNo": "2026-1479",
-      "announcedDate": "2026-11-20",
-      "startDate": "2026-11-20",
-      "endDate": "2026-12-31",
-      "status": "진행 중",
-      "mappingLbicId": "0",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 주택법 시행규칙 일부개정령(안).pdf",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/11240310/4155PP9T7GL4I8S8FWP6",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89542"
     },
     {
       "noticeKey": "notice:89524:2026-11-19",
@@ -14248,7 +14248,7 @@
       "startDate": "",
       "endDate": "",
       "status": "진행 중",
-      "mappingLbicId": "2000000328778",
+      "mappingLbicId": "2000000317562",
       "announceType": "TYPE5",
       "fileName": "(법령안) 실내공기질 관리법 시행규칙 일부개정령(안).pdf",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/10954756/236UC930G82WPLNFBIFK",
