@@ -1,12 +1,12 @@
 {
   "status": "ready",
   "source": "국민참여입법센터 공식 API",
-  "generatedAt": "2026-12-31T19:53:03.539910+00:00",
+  "generatedAt": "2027-01-01T06:58:32.850227+00:00",
   "range": {
-    "from": "2026-06-30",
-    "to": "2027-06-30"
+    "from": "2026-07-01",
+    "to": "2027-07-01"
   },
-  "requestCount": 34,
+  "requestCount": 33,
   "records": [
     {
       "noticeKey": "notice:90192:2026-12-31",
@@ -4438,7 +4438,7 @@
       "announcedDate": "2026-11-20",
       "startDate": "2026-11-20",
       "endDate": "2026-12-31",
-      "status": "진행 중",
+      "status": "종료",
       "mappingLbicId": "2000000332896",
       "announceType": "TYPE5",
       "fileName": "(법령안) 주택법 시행령 일부개정령(안).hwpx",
@@ -4455,7 +4455,7 @@
       "announcedDate": "2026-11-20",
       "startDate": "2026-11-20",
       "endDate": "2026-12-31",
-      "status": "진행 중",
+      "status": "종료",
       "mappingLbicId": "0",
       "announceType": "TYPE5",
       "fileName": "(법령안) 주택법 시행규칙 일부개정령(안).pdf",
@@ -9121,40 +9121,6 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88852"
     },
     {
-      "noticeKey": "notice:87384:날짜미상",
-      "sequence": "87384",
-      "title": "항공사업법 시행령 일부개정령안 입법예고",
-      "lawClass": "대통령령",
-      "ministry": "국토교통부",
-      "noticeNo": "2026-871",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "0",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 항공사업법 시행령 일부개정령(안).pdf",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10881106/G99B0QQ6N9MR78JC2R1D",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87384"
-    },
-    {
-      "noticeKey": "notice:87382:날짜미상",
-      "sequence": "87382",
-      "title": "항공사업법 시행규칙 일부개정령안 입법예고",
-      "lawClass": "부령",
-      "ministry": "국토교통부",
-      "noticeNo": "2026-874",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "0",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 항공사업법 시행규칙 일부개정령(안).pdf",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10881154/0IGJLM8MUH7GOIX8D4N1",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87382"
-    },
-    {
       "noticeKey": "notice:89382:날짜미상",
       "sequence": "89382",
       "title": "항공보안법 시행령 일부개정령안 입법예고",
@@ -9478,6 +9444,23 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88894"
     },
     {
+      "noticeKey": "notice:88904:날짜미상",
+      "sequence": "88904",
+      "title": "특수임무유공자 예우 및 단체설립에 관한 법률 시행령 일부개정령안 입법예고",
+      "lawClass": "대통령령",
+      "ministry": "국가보훈부",
+      "noticeNo": "2026-259",
+      "announcedDate": "",
+      "startDate": "",
+      "endDate": "2026-11-10",
+      "status": "종료",
+      "mappingLbicId": "2000000331400",
+      "announceType": "TYPE5",
+      "fileName": "(법령안) 특수임무유공자 예우 및 단체설립에 관한 법률 시행령 일부개정령(안).hwpx",
+      "fileUrl": "http://www.lawmaking.go.kr/file/download/11114524/BA8HDWVTLAUVQGCSPRQH",
+      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88904"
+    },
+    {
       "noticeKey": "notice:88816:날짜미상",
       "sequence": "88816",
       "title": "특수임무유공자 예우 및 단체설립에 관한 법률 시행령 일부개정령안 입법예고",
@@ -9510,23 +9493,6 @@
       "fileName": "(법령안) 특수임무유공자 예우 및 단체설립에 관한 법률 시행령 일부개정령(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/11097654/PJ78XI44SRV5JXSAECZ3",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88746"
-    },
-    {
-      "noticeKey": "notice:88904:날짜미상",
-      "sequence": "88904",
-      "title": "특수임무유공자 예우 및 단체설립에 관한 법률 시행령 일부개정령안 입법예고",
-      "lawClass": "대통령령",
-      "ministry": "국가보훈부",
-      "noticeNo": "2026-259",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "2026-11-10",
-      "status": "종료",
-      "mappingLbicId": "2000000331400",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 특수임무유공자 예우 및 단체설립에 관한 법률 시행령 일부개정령(안).hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/11114524/BA8HDWVTLAUVQGCSPRQH",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88904"
     },
     {
       "noticeKey": "notice:88630:날짜미상",
@@ -12419,23 +12385,6 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88618"
     },
     {
-      "noticeKey": "notice:87376:날짜미상",
-      "sequence": "87376",
-      "title": "자연환경보전법 시행령 일부개정령안 입법예고",
-      "lawClass": "대통령령",
-      "ministry": "기후에너지환경부",
-      "noticeNo": "2026-637",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "0",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 자연환경보전법 시행령 일부개정령(안).pdf",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10880684/6IPKDNQUD481D9QDHNK7",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87376"
-    },
-    {
       "noticeKey": "notice:89274:날짜미상",
       "sequence": "89274",
       "title": "자연환경보전법 시행령 일부개정령안 입법예고",
@@ -12451,23 +12400,6 @@
       "fileName": "(법령안) 자연환경보전법 시행령 일부개정령(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/11189162/W26RD40GH0WJI0XYYCIR",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89274"
-    },
-    {
-      "noticeKey": "notice:87374:날짜미상",
-      "sequence": "87374",
-      "title": "자연환경보전법 시행규칙 일부개정령안 입법예고",
-      "lawClass": "부령",
-      "ministry": "기후에너지환경부",
-      "noticeNo": "2026-638",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "0",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 자연환경보전법 시행규칙 일부개정령(안).pdf",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10885194/YNPCM6IADGG5EQX7YUWG",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87374"
     },
     {
       "noticeKey": "notice:89232:날짜미상",
@@ -13150,23 +13082,6 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88458"
     },
     {
-      "noticeKey": "notice:87530:날짜미상",
-      "sequence": "87530",
-      "title": "유아교육법 시행령 일부개정령안 입법예고",
-      "lawClass": "대통령령",
-      "ministry": "교육부",
-      "noticeNo": "2026-269",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "2000000329586",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 유아교육법 시행령 일부개정령(안)#2.hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10896576/220ZP3JVYGUU3ILTJTFS",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87530"
-    },
-    {
       "noticeKey": "notice:87872:날짜미상",
       "sequence": "87872",
       "title": "유아교육법 시행령 일부개정령안 입법예고",
@@ -13182,6 +13097,23 @@
       "fileName": "(법령안) 유아교육법 시행령 일부개정령(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/10957554/VY749W94LLR6MQUH1ZJ5",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87872"
+    },
+    {
+      "noticeKey": "notice:87530:날짜미상",
+      "sequence": "87530",
+      "title": "유아교육법 시행령 일부개정령안 입법예고",
+      "lawClass": "대통령령",
+      "ministry": "교육부",
+      "noticeNo": "2026-269",
+      "announcedDate": "",
+      "startDate": "",
+      "endDate": "",
+      "status": "진행 중",
+      "mappingLbicId": "2000000329586",
+      "announceType": "TYPE5",
+      "fileName": "(법령안) 유아교육법 시행령 일부개정령(안)#2.hwpx",
+      "fileUrl": "http://www.lawmaking.go.kr/file/download/10896576/220ZP3JVYGUU3ILTJTFS",
+      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87530"
     },
     {
       "noticeKey": "notice:87464:날짜미상",
@@ -14032,23 +13964,6 @@
       "fileName": "(법령안) 양자과학기술 및 양자산업 육성에 관한 법률 시행령 일부개정령(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/11198328/Q4APX8DY3320CF3OB4OR",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89298"
-    },
-    {
-      "noticeKey": "notice:87380:날짜미상",
-      "sequence": "87380",
-      "title": "양육비 이행확보 및 지원에 관한 법률 시행령 일부개정령안 재입법예고",
-      "lawClass": "대통령령",
-      "ministry": "성평등가족부",
-      "noticeNo": "2026-108",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "2000000328378",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 양육비 이행확보 및 지원에 관한 법률 시행령 일부개정령(안).pdf",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10880036/2VDAK26VSYSOLE4103UD",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87380"
     },
     {
       "noticeKey": "notice:87760:날짜미상",
@@ -15530,23 +15445,6 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87458"
     },
     {
-      "noticeKey": "notice:88742:날짜미상",
-      "sequence": "88742",
-      "title": "산업안전보건법 시행령 일부개정령안 입법예고",
-      "lawClass": "대통령령",
-      "ministry": "고용노동부",
-      "noticeNo": "2026-451",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "2000000328178",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 산업안전보건법 시행령 일부개정령(안).hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/11092310/7JVNO8LVK58MGRZMQB9S",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88742"
-    },
-    {
       "noticeKey": "notice:88898:날짜미상",
       "sequence": "88898",
       "title": "산업안전보건법 시행령 일부개정령안 입법예고",
@@ -15562,6 +15460,23 @@
       "fileName": "(법령안) 산업안전보건법 시행령 일부개정령(안).pdf",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/11113866/1LKYPCY134YA26ULMFBV",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88898"
+    },
+    {
+      "noticeKey": "notice:88742:날짜미상",
+      "sequence": "88742",
+      "title": "산업안전보건법 시행령 일부개정령안 입법예고",
+      "lawClass": "대통령령",
+      "ministry": "고용노동부",
+      "noticeNo": "2026-451",
+      "announcedDate": "",
+      "startDate": "",
+      "endDate": "",
+      "status": "진행 중",
+      "mappingLbicId": "2000000328178",
+      "announceType": "TYPE5",
+      "fileName": "(법령안) 산업안전보건법 시행령 일부개정령(안).hwpx",
+      "fileUrl": "http://www.lawmaking.go.kr/file/download/11092310/7JVNO8LVK58MGRZMQB9S",
+      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88742"
     },
     {
       "noticeKey": "notice:87684:날짜미상",
@@ -16227,6 +16142,23 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87934"
     },
     {
+      "noticeKey": "notice:88910:날짜미상",
+      "sequence": "88910",
+      "title": "보훈보상대상자 지원에 관한 법률 시행령 일부개정령안 입법예고",
+      "lawClass": "대통령령",
+      "ministry": "국가보훈부",
+      "noticeNo": "2026-256",
+      "announcedDate": "",
+      "startDate": "",
+      "endDate": "2026-11-10",
+      "status": "종료",
+      "mappingLbicId": "2000000331392",
+      "announceType": "TYPE5",
+      "fileName": "(법령안) 보훈보상대상자 지원에 관한 법률 시행령 일부개정령(안).hwpx",
+      "fileUrl": "http://www.lawmaking.go.kr/file/download/11114612/G5LKHJGQNFW480E601O6",
+      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88910"
+    },
+    {
       "noticeKey": "notice:88752:날짜미상",
       "sequence": "88752",
       "title": "보훈보상대상자 지원에 관한 법률 시행령 일부개정령안 입법예고",
@@ -16259,23 +16191,6 @@
       "fileName": "(법령안) 보훈보상대상자 지원에 관한 법률 시행령 일부개정령(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/11097348/2GAD8T4IKYC6GMSC8QK4",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88750"
-    },
-    {
-      "noticeKey": "notice:88910:날짜미상",
-      "sequence": "88910",
-      "title": "보훈보상대상자 지원에 관한 법률 시행령 일부개정령안 입법예고",
-      "lawClass": "대통령령",
-      "ministry": "국가보훈부",
-      "noticeNo": "2026-256",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "2026-11-10",
-      "status": "종료",
-      "mappingLbicId": "2000000331392",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 보훈보상대상자 지원에 관한 법률 시행령 일부개정령(안).hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/11114612/G5LKHJGQNFW480E601O6",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88910"
     },
     {
       "noticeKey": "notice:89338:날짜미상",
@@ -16344,23 +16259,6 @@
       "fileName": "(법령안) 보호관찰 등에 관한 법률 시행규칙 일부개정령(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/11058068/6P342QDQBQ00PJ9MJIU9",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88556"
-    },
-    {
-      "noticeKey": "notice:87378:날짜미상",
-      "sequence": "87378",
-      "title": "보조금 관리에 관한 법률 시행령 일부개정령안 입법예고",
-      "lawClass": "대통령령",
-      "ministry": "기획예산처",
-      "noticeNo": "2026-124",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "0",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 보조금 관리에 관한 법률 시행령 일부개정령(안).pdf",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10877312/TIAPVYNQITQDP0ZWZF4S",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87378"
     },
     {
       "noticeKey": "notice:88592:날짜미상",
@@ -18029,6 +17927,23 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88938"
     },
     {
+      "noticeKey": "notice:88318:날짜미상",
+      "sequence": "88318",
+      "title": "도로교통법 시행규칙 일부개정령안 입법예고",
+      "lawClass": "부령",
+      "ministry": "경찰청",
+      "noticeNo": "2026-28",
+      "announcedDate": "",
+      "startDate": "",
+      "endDate": "2026-10-12",
+      "status": "종료",
+      "mappingLbicId": "2000000330076",
+      "announceType": "TYPE5",
+      "fileName": "(법령안) 도로교통법 시행규칙 일부개정령(안).hwpx",
+      "fileUrl": "http://www.lawmaking.go.kr/file/download/11024652/FFDFJ13M67G1890OKOGV",
+      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88318"
+    },
+    {
       "noticeKey": "notice:88060:날짜미상",
       "sequence": "88060",
       "title": "도로교통법 시행규칙 일부개정령안 입법예고",
@@ -18078,23 +17993,6 @@
       "fileName": "(법령안) 도로교통법 시행규칙 일부개정령(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/11061248/YEXVA7IZP1IDDNCQWUTL",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88588"
-    },
-    {
-      "noticeKey": "notice:88318:날짜미상",
-      "sequence": "88318",
-      "title": "도로교통법 시행규칙 일부개정령안 입법예고",
-      "lawClass": "부령",
-      "ministry": "경찰청",
-      "noticeNo": "2026-28",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "2026-10-12",
-      "status": "종료",
-      "mappingLbicId": "2000000330076",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 도로교통법 시행규칙 일부개정령(안).hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/11024652/FFDFJ13M67G1890OKOGV",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88318"
     },
     {
       "noticeKey": "notice:88296:날짜미상",
@@ -18216,6 +18114,23 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88070"
     },
     {
+      "noticeKey": "notice:87888:날짜미상",
+      "sequence": "87888",
+      "title": "대기환경보전법 시행령 일부개정령안 입법예고",
+      "lawClass": "대통령령",
+      "ministry": "기후에너지환경부",
+      "noticeNo": "2026-752",
+      "announcedDate": "",
+      "startDate": "",
+      "endDate": "",
+      "status": "진행 중",
+      "mappingLbicId": "2000000329558",
+      "announceType": "TYPE5",
+      "fileName": "(법령안) 대기환경보전법 시행령 일부개정령(안).hwpx",
+      "fileUrl": "http://www.lawmaking.go.kr/file/download/10957680/XNMO2F4P9PCJB5OL05I8",
+      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87888"
+    },
+    {
       "noticeKey": "notice:87874:날짜미상",
       "sequence": "87874",
       "title": "대기환경보전법 시행령 일부개정령안 입법예고",
@@ -18248,23 +18163,6 @@
       "fileName": "(법령안) 대기환경보전법 시행령 일부개정령(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/10914596/ZJZXZURS2J8MV6MAHK7T",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87700"
-    },
-    {
-      "noticeKey": "notice:87888:날짜미상",
-      "sequence": "87888",
-      "title": "대기환경보전법 시행령 일부개정령안 입법예고",
-      "lawClass": "대통령령",
-      "ministry": "기후에너지환경부",
-      "noticeNo": "2026-752",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "2000000329558",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 대기환경보전법 시행령 일부개정령(안).hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10957680/XNMO2F4P9PCJB5OL05I8",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87888"
     },
     {
       "noticeKey": "notice:87832:날짜미상",
@@ -20035,23 +19933,6 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88890"
     },
     {
-      "noticeKey": "notice:87398:날짜미상",
-      "sequence": "87398",
-      "title": "국무회의 규정 일부개정령안 입법예고",
-      "lawClass": "대통령령",
-      "ministry": "행정안전부",
-      "noticeNo": "2026-837",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "2000000328534",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 국무회의 규정 일부개정령(안).hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10882868/KCLUS5Y30BVY69HN1BDU",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87398"
-    },
-    {
       "noticeKey": "notice:88382:날짜미상",
       "sequence": "88382",
       "title": "국무조정실과 그 소속기관 직제 일부개정령안 입법예고",
@@ -20341,6 +20222,23 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88834"
     },
     {
+      "noticeKey": "notice:88914:날짜미상",
+      "sequence": "88914",
+      "title": "국가유공자 등 예우 및 지원에 관한 법률 시행령 일부개정령안 입법예고",
+      "lawClass": "대통령령",
+      "ministry": "국가보훈부",
+      "noticeNo": "2026-254",
+      "announcedDate": "",
+      "startDate": "",
+      "endDate": "2026-11-10",
+      "status": "종료",
+      "mappingLbicId": "2000000331362",
+      "announceType": "TYPE5",
+      "fileName": "(법령안) 국가유공자 등 예우 및 지원에 관한 법률 시행령 일부개정령(안).hwpx",
+      "fileUrl": "http://www.lawmaking.go.kr/file/download/11114628/Y6PA1RQ87HV0Q79K7MUO",
+      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88914"
+    },
+    {
       "noticeKey": "notice:88892:날짜미상",
       "sequence": "88892",
       "title": "국가유공자 등 예우 및 지원에 관한 법률 시행령 일부개정령안 입법예고",
@@ -20373,23 +20271,6 @@
       "fileName": "(법령안) 국가유공자 등 예우 및 지원에 관한 법률 시행령 일부개정령(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/11097438/4KBJVRX3L89YB7U6EJ31",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88810"
-    },
-    {
-      "noticeKey": "notice:88914:날짜미상",
-      "sequence": "88914",
-      "title": "국가유공자 등 예우 및 지원에 관한 법률 시행령 일부개정령안 입법예고",
-      "lawClass": "대통령령",
-      "ministry": "국가보훈부",
-      "noticeNo": "2026-254",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "2026-11-10",
-      "status": "종료",
-      "mappingLbicId": "2000000331362",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 국가유공자 등 예우 및 지원에 관한 법률 시행령 일부개정령(안).hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/11114628/Y6PA1RQ87HV0Q79K7MUO",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88914"
     },
     {
       "noticeKey": "notice:89340:날짜미상",
@@ -20426,23 +20307,6 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89776"
     },
     {
-      "noticeKey": "notice:88846:날짜미상",
-      "sequence": "88846",
-      "title": "국가유공자 등 예우 및 지원에 관한 법률 시행규칙 일부개정령안 입법예고",
-      "lawClass": "부령",
-      "ministry": "국가보훈부",
-      "noticeNo": "2026-252",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "0",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 국가유공자 등 예우 및 지원에 관한 법률 시행규칙 일부개정령(안).hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/11110980/2A7K6NO9X4B0PM4XN354",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88846"
-    },
-    {
       "noticeKey": "notice:88912:날짜미상",
       "sequence": "88912",
       "title": "국가유공자 등 예우 및 지원에 관한 법률 시행규칙 일부개정령안 입법예고",
@@ -20458,6 +20322,23 @@
       "fileName": "(법령안) 국가유공자 등 예우 및 지원에 관한 법률 시행규칙 일부개정령(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/11114624/ZRR43TH87IHIE509IGQW",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88912"
+    },
+    {
+      "noticeKey": "notice:88846:날짜미상",
+      "sequence": "88846",
+      "title": "국가유공자 등 예우 및 지원에 관한 법률 시행규칙 일부개정령안 입법예고",
+      "lawClass": "부령",
+      "ministry": "국가보훈부",
+      "noticeNo": "2026-252",
+      "announcedDate": "",
+      "startDate": "",
+      "endDate": "",
+      "status": "진행 중",
+      "mappingLbicId": "0",
+      "announceType": "TYPE5",
+      "fileName": "(법령안) 국가유공자 등 예우 및 지원에 관한 법률 시행규칙 일부개정령(안).hwpx",
+      "fileUrl": "http://www.lawmaking.go.kr/file/download/11110980/2A7K6NO9X4B0PM4XN354",
+      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88846"
     },
     {
       "noticeKey": "notice:88062:날짜미상",
@@ -22568,23 +22449,6 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88604"
     },
     {
-      "noticeKey": "notice:87694:날짜미상",
-      "sequence": "87694",
-      "title": "건축법 시행령 일부개정령안 입법예고",
-      "lawClass": "대통령령",
-      "ministry": "국토교통부",
-      "noticeNo": "2026-927",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "0",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 건축법 시행령 일부개정령(안).hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10915314/NHNCD4NCS7SD2M20GP1M",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87694"
-    },
-    {
       "noticeKey": "notice:87892:날짜미상",
       "sequence": "87892",
       "title": "건축법 시행령 일부개정령안 입법예고",
@@ -22600,6 +22464,23 @@
       "fileName": "(법령안) 건축법 시행령 일부개정령(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/10960242/T41SFKVRC1XWIT2RONSX",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87892"
+    },
+    {
+      "noticeKey": "notice:87694:날짜미상",
+      "sequence": "87694",
+      "title": "건축법 시행령 일부개정령안 입법예고",
+      "lawClass": "대통령령",
+      "ministry": "국토교통부",
+      "noticeNo": "2026-927",
+      "announcedDate": "",
+      "startDate": "",
+      "endDate": "",
+      "status": "진행 중",
+      "mappingLbicId": "0",
+      "announceType": "TYPE5",
+      "fileName": "(법령안) 건축법 시행령 일부개정령(안).hwpx",
+      "fileUrl": "http://www.lawmaking.go.kr/file/download/10915314/NHNCD4NCS7SD2M20GP1M",
+      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87694"
     },
     {
       "noticeKey": "notice:88658:날짜미상",
@@ -22770,23 +22651,6 @@
       "fileName": "(법령안) 개인정보 보호위원회 직제 시행규칙 일부개정령(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/11194374/6DABMKIN270F1CIYV0T8",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89288"
-    },
-    {
-      "noticeKey": "notice:87372:날짜미상",
-      "sequence": "87372",
-      "title": "개인정보 보호법 시행령 일부개정령안 입법예고",
-      "lawClass": "대통령령",
-      "ministry": "개인정보보호위원회",
-      "noticeNo": "2026-77",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "2000000328372",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 개인정보 보호법 시행령 일부개정령(안).pdf",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10879848/G2BS8O3PXZXT2HGZQSLR",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87372"
     },
     {
       "noticeKey": "notice:88642:날짜미상",
@@ -23622,23 +23486,6 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89758"
     },
     {
-      "noticeKey": "notice:88748:날짜미상",
-      "sequence": "88748",
-      "title": "5·18민주유공자예우 및 단체설립에 관한 법률 시행령 일부개정령안 입법예고",
-      "lawClass": "대통령령",
-      "ministry": "국가보훈부",
-      "noticeNo": "2026-247",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "2026-11-20",
-      "status": "종료",
-      "mappingLbicId": "0",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 5·18민주유공자예우 및 단체설립에 관한 법률 시행령 일부개정령(안).hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/11097652/H67SDM4QI7BJI11Y8WIC",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88748"
-    },
-    {
       "noticeKey": "notice:88906:날짜미상",
       "sequence": "88906",
       "title": "5·18민주유공자예우 및 단체설립에 관한 법률 시행령 일부개정령안 입법예고",
@@ -23654,6 +23501,23 @@
       "fileName": "(법령안) 5·18민주유공자예우 및 단체설립에 관한 법률 시행령 일부개정령(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/11114548/Q6LB21F9SNQVCVTUYXID",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88906"
+    },
+    {
+      "noticeKey": "notice:88748:날짜미상",
+      "sequence": "88748",
+      "title": "5·18민주유공자예우 및 단체설립에 관한 법률 시행령 일부개정령안 입법예고",
+      "lawClass": "대통령령",
+      "ministry": "국가보훈부",
+      "noticeNo": "2026-247",
+      "announcedDate": "",
+      "startDate": "",
+      "endDate": "2026-11-20",
+      "status": "종료",
+      "mappingLbicId": "0",
+      "announceType": "TYPE5",
+      "fileName": "(법령안) 5·18민주유공자예우 및 단체설립에 관한 법률 시행령 일부개정령(안).hwpx",
+      "fileUrl": "http://www.lawmaking.go.kr/file/download/11097652/H67SDM4QI7BJI11Y8WIC",
+      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88748"
     },
     {
       "noticeKey": "notice:88814:날짜미상",
