@@ -1,10 +1,10 @@
 {
   "status": "ready",
   "source": "국민참여입법센터 공식 API",
-  "generatedAt": "2027-01-01T06:58:32.850227+00:00",
+  "generatedAt": "2027-01-02T06:21:47.092562+00:00",
   "range": {
-    "from": "2026-07-01",
-    "to": "2027-07-01"
+    "from": "2026-07-02",
+    "to": "2027-07-02"
   },
   "requestCount": 33,
   "records": [
@@ -10379,23 +10379,6 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89844"
     },
     {
-      "noticeKey": "notice:87334:날짜미상",
-      "sequence": "87334",
-      "title": "지식재산처와 그 소속기관 직제 시행규칙 일부개정령안 입법예고",
-      "lawClass": "총리령",
-      "ministry": "지식재산처",
-      "noticeNo": "2026-181",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "2000000328578",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 지식재산처와 그 소속기관 직제 시행규칙 일부개정령(안).pdf",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10880752/ZM65HD0B7KLR6MZOSA8G",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87334"
-    },
-    {
       "noticeKey": "notice:89792:날짜미상",
       "sequence": "89792",
       "title": "지식재산처와 그 소속기관 직제 시행규칙 일부개정령안 입법예고",
@@ -11654,23 +11637,6 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88364"
     },
     {
-      "noticeKey": "notice:87386:날짜미상",
-      "sequence": "87386",
-      "title": "정부 감사조직 기능 강화를 위한 과학기술정보통신부와 그 소속기관 직제 등 24개 대통령령의 일부개정령안 입법예고",
-      "lawClass": "대통령령",
-      "ministry": "행정안전부",
-      "noticeNo": "2026-817",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "2000000328410",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 정부 감사조직 기능 강화를 위한 과학기술정보통신부와 그 소속기관 직제 등 24개 대통령령의 일부개정령(안)#2.hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10880774/DITB7I9FJ0A3C31JZXYG",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87386"
-    },
-    {
       "noticeKey": "notice:87532:날짜미상",
       "sequence": "87532",
       "title": "정보통신망 이용촉진 및 정보보호 등에 관한 법률 시행령 일부개정령안 입법예고",
@@ -12538,23 +12504,6 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87850"
     },
     {
-      "noticeKey": "notice:88626:날짜미상",
-      "sequence": "88626",
-      "title": "자본시장과 금융투자업에 관한 법률 시행령 일부개정령안 입법예고",
-      "lawClass": "대통령령",
-      "ministry": "금융위원회",
-      "noticeNo": "2026-618",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "2000000330976",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 자본시장과 금융투자업에 관한 법률 시행령 일부개정령(안).hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/11071018/NIX7ISCUAXAUCBXKRZ0Q",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88626"
-    },
-    {
       "noticeKey": "notice:88924:날짜미상",
       "sequence": "88924",
       "title": "자본시장과 금융투자업에 관한 법률 시행령 일부개정령안 입법예고",
@@ -12570,6 +12519,23 @@
       "fileName": "(법령안) 자본시장과 금융투자업에 관한 법률 시행령 일부개정령(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/11120216/BQAXR4ZNAHA4H1PKDU2P",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88924"
+    },
+    {
+      "noticeKey": "notice:88626:날짜미상",
+      "sequence": "88626",
+      "title": "자본시장과 금융투자업에 관한 법률 시행령 일부개정령안 입법예고",
+      "lawClass": "대통령령",
+      "ministry": "금융위원회",
+      "noticeNo": "2026-618",
+      "announcedDate": "",
+      "startDate": "",
+      "endDate": "",
+      "status": "진행 중",
+      "mappingLbicId": "2000000330976",
+      "announceType": "TYPE5",
+      "fileName": "(법령안) 자본시장과 금융투자업에 관한 법률 시행령 일부개정령(안).hwpx",
+      "fileUrl": "http://www.lawmaking.go.kr/file/download/11071018/NIX7ISCUAXAUCBXKRZ0Q",
+      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88626"
     },
     {
       "noticeKey": "notice:88710:날짜미상",
@@ -12723,23 +12689,6 @@
       "fileName": "(법령안) 인사혁신처와 그 소속기관 직제 일부개정령(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/11037426/2XMVEIPTU3JR0N8PG1TK",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88346"
-    },
-    {
-      "noticeKey": "notice:87330:날짜미상",
-      "sequence": "87330",
-      "title": "인사혁신처와 그 소속기관 직제 시행규칙 일부개정안 입법예고",
-      "lawClass": "총리령",
-      "ministry": "인사혁신처",
-      "noticeNo": "2026-359",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "2000000328350",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 인사혁신처와 그 소속기관 직제 시행규칙 일부개정(안).pdf",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10880332/WSGSVPC6G1VZ1MKNFTSI",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87330"
     },
     {
       "noticeKey": "notice:88044:날짜미상",
@@ -14221,23 +14170,6 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89832"
     },
     {
-      "noticeKey": "notice:87392:날짜미상",
-      "sequence": "87392",
-      "title": "식품의약품안전처와 그 소속기관 직제 시행규칙 일부개정령안 입법예고",
-      "lawClass": "총리령",
-      "ministry": "식품의약품안전처",
-      "noticeNo": "2026-295",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "2000000328746",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 식품의약품안전처와 그 소속기관 직제 시행규칙 일부개정령(안).pdf",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10880748/6KO1FXJDNPMR9CI6AC4A",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87392"
-    },
-    {
       "noticeKey": "notice:88040:날짜미상",
       "sequence": "88040",
       "title": "식품의약품안전처와 그 소속기관 직제 시행규칙 일부개정령안 입법예고",
@@ -15579,23 +15511,6 @@
       "fileName": "(법령안) 산업단지 인·허가 절차 간소화를 위한 특례법 시행령 일부개정령(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/11208660/T32LOGFS4C24MXH9RYLU",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89412"
-    },
-    {
-      "noticeKey": "notice:87332:날짜미상",
-      "sequence": "87332",
-      "title": "산림청과 그 소속기관 직제 시행규칙 일부개정령안 입법예고",
-      "lawClass": "부령",
-      "ministry": "산림청",
-      "noticeNo": "2026-288",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "2000000328692",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 산림청과 그 소속기관 직제 시행규칙 일부개정령(안).pdf",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10880696/IG4HGDP3J0241FNW5Y8C",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87332"
     },
     {
       "noticeKey": "notice:89708:날짜미상",
@@ -17162,23 +17077,6 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87636"
     },
     {
-      "noticeKey": "notice:87388:날짜미상",
-      "sequence": "87388",
-      "title": "민간임대주택에 관한 특별법 시행규칙 일부개정령안 입법예고",
-      "lawClass": "부령",
-      "ministry": "국토교통부",
-      "noticeNo": "2026-807",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "2000000327964",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 민간임대주택에 관한 특별법 시행규칙 일부개정령(안).hwpx",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10880912/APQ9VYKU57YUSDEW1P5S",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87388"
-    },
-    {
       "noticeKey": "notice:88238:날짜미상",
       "sequence": "88238",
       "title": "미래대응기금 설치 및 운용에 관한 법률 제정안 입법예고",
@@ -17364,23 +17262,6 @@
       "fileName": "(법령안) 문화체육관광부와 그 소속기관 직제 시행규칙 일부개정령(안).pdf",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/10883018/PPZE8XE3R7QMA7SH9TCH",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87416"
-    },
-    {
-      "noticeKey": "notice:87396:날짜미상",
-      "sequence": "87396",
-      "title": "문화체육관광부와 그 소속기관 직제 시행규칙 일부개정령안 입법예고",
-      "lawClass": "부령",
-      "ministry": "문화체육관광부",
-      "noticeNo": "2026-255",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "2000000328776",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 문화체육관광부와 그 소속기관 직제 시행규칙 일부개정령(안).pdf",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10880584/FMP4C55IXMJPADRKPJMU",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87396"
     },
     {
       "noticeKey": "notice:88072:날짜미상",
@@ -18826,23 +18707,6 @@
       "fileName": "(법령안) 기상청과 그 소속기관 직제 일부개정령(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/11297440/MBA03P1P2XNOIH4OK5GP",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89850"
-    },
-    {
-      "noticeKey": "notice:87328:날짜미상",
-      "sequence": "87328",
-      "title": "기상청과 그 소속기관 직제 시행규칙 일부개정령안 입법예고",
-      "lawClass": "부령",
-      "ministry": "기상청",
-      "noticeNo": "2026-90",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "2000000328264",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 기상청과 그 소속기관 직제 시행규칙 일부개정령(안).pdf",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10883192/NF1E8RY23TZEB8U6Z59Q",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87328"
     },
     {
       "noticeKey": "notice:88004:날짜미상",
@@ -20426,23 +20290,6 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87662"
     },
     {
-      "noticeKey": "notice:87394:날짜미상",
-      "sequence": "87394",
-      "title": "국가데이터처와 그 소속기관 직제 시행규칙 일부개정령안 입법예고",
-      "lawClass": "총리령",
-      "ministry": "국가데이터처",
-      "noticeNo": "2026-195",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "2000000328442",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 국가데이터처와 그 소속기관 직제 시행규칙 일부개정령(안).pdf",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10880430/O4IFI0O5KBFS7M9ZGJNG",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87394"
-    },
-    {
       "noticeKey": "notice:88034:날짜미상",
       "sequence": "88034",
       "title": "국가데이터처와 그 소속기관 직제 시행규칙 일부개정령안 입법예고",
@@ -21087,23 +20934,6 @@
       "fileName": "(법령안) 공증 서류의 보존에 관한 규칙 일부개정령(안).hwpx",
       "fileUrl": "http://www.lawmaking.go.kr/file/download/11058592/7K00DW58KV1ZUCPCKOU4",
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88574"
-    },
-    {
-      "noticeKey": "notice:87390:날짜미상",
-      "sequence": "87390",
-      "title": "공중위생관리법 시행령 일부개정령안 입법예고",
-      "lawClass": "대통령령",
-      "ministry": "보건복지부",
-      "noticeNo": "2026-526",
-      "announcedDate": "",
-      "startDate": "",
-      "endDate": "",
-      "status": "진행 중",
-      "mappingLbicId": "0",
-      "announceType": "TYPE5",
-      "fileName": "(법령안) 공중위생관리법 시행령 일부개정령(안).pdf",
-      "fileUrl": "http://www.lawmaking.go.kr/file/download/10880458/PBB205E72F3URZM2NTOU",
-      "officialUrl": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/87390"
     },
     {
       "noticeKey": "notice:88386:날짜미상",
